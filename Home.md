@@ -34,7 +34,7 @@ Open work clusters around documentation (73% file coverage), 0 security findings
 
 ```
 grep -rn '<keyword>' index.md community_*.md
-readmenator query "<question>" --target readmenator_strass_strassen_lj84bygq
+readmenator query "<question>" --target push_strass_strassen_20261007_212737
 ```
 
 ## Concept Wiki
