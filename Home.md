@@ -7,7 +7,7 @@
 
 ## Vault Overview
 
-The codebase centres on [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py), [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py), [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py). Architecturally it is 4 layers, dominant utility (55 files) across 1 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/xray_tensor_diffractometer.py), [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py), [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py). Architecturally it is 4 layers, dominant utility (55 files) across 1 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
 Communities are self-contained in the resolved import graph; no cross-boundary bridges were recorded.
 
@@ -45,11 +45,11 @@ readmenator query "<question>" --target strass_strassen
 
 | File | Score |
 |------|-------|
-| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py) | 13.2 |
-| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py) | 12.3 |
-| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py) | 11.6 |
-| [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/all_test_extended.py) | 11.4 |
-| [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/unified_hidden_connections_suite.py) | 9.9 |
+| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/xray_tensor_diffractometer.py) | 13.2 |
+| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py) | 12.3 |
+| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py) | 11.6 |
+| [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/all_test_extended.py) | 11.4 |
+| [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/unified_hidden_connections_suite.py) | 9.9 |
 
 ## Strongest Connections
 

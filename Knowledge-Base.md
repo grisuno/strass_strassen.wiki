@@ -3,15 +3,15 @@
 > Generated offline by **readmenator**. 60 files, 2032 symbols, 617 imports. Supports C, C++, Python, Go, Rust, JS/TS, Java, C#, Shell, PHP, Dart, GDScript, Nim, ASM, Ruby, Swift, Kotlin, Scala, Lua, Elixir.
 > No LLMs. No tokens. Pure static analysis. See more [here](https://github.com/grisuno/ReadMenator)
 
-**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
+**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
 
-**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
+**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
 
-**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-wiki/REPORT.md).
+**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-wiki/REPORT.md).
 
 **Total Files Parsed:** 60 | **Total Symbols Extracted:** 2032 | **Total Imports:** 617
 
-<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:f08f592 | date:2026-07-18 -->
+<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:d112f5a | date:2026-07-18 -->
 
 
 ## Table of Contents
@@ -60,16 +60,16 @@
 
 | File | Imports | Symbols | Language |
 |------|---------|---------|----------|
-| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py) | 27 | 132 | py |
-| [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/percolation_analysis.py) | 25 | 91 | py |
+| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/xray_tensor_diffractometer.py) | 27 | 132 | py |
+| [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/percolation_analysis.py) | 25 | 91 | py |
 | `all_test_extended.py` | 22 | 114 | py |
 | `validate2.py` | 22 | 71 | py |
-| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py) | 20 | 116 | py |
-| [`grain.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/grain.py) | 20 | 77 | py |
-| [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/gravity.py) | 20 | 88 | py |
-| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py) | 19 | 123 | py |
-| [`experimetn2.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experimetn2.py) | 19 | 58 | py |
-| [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/unified_hidden_connections_suite.py) | 19 | 99 | py |
+| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py) | 20 | 116 | py |
+| [`grain.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/grain.py) | 20 | 77 | py |
+| [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/gravity.py) | 20 | 88 | py |
+| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py) | 19 | 123 | py |
+| [`experimetn2.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experimetn2.py) | 19 | 58 | py |
+| [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/unified_hidden_connections_suite.py) | 19 | 99 | py |
 
 ---
 
@@ -86,12 +86,12 @@ Auto-detected from path patterns, naming conventions, and imported frameworks.
 
 ### utility
 
-- [`app.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/app.py) (py, 3 symbols)
-- [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/batch_size.py) (py, 41 symbols)
-- [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/boltzmann_experiments.py) (py, 60 symbols)
-- [`compute_gns_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/compute_gns_checkpoints.py) (py, 2 symbols)
-- [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/crystallography.py) (py, 45 symbols)
-- [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py) (py, 123 symbols)
+- [`app.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/app.py) (py, 3 symbols)
+- [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/batch_size.py) (py, 41 symbols)
+- [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/boltzmann_experiments.py) (py, 60 symbols)
+- [`compute_gns_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/compute_gns_checkpoints.py) (py, 2 symbols)
+- [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/crystallography.py) (py, 45 symbols)
+- [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py) (py, 123 symbols)
 - `ablation_8192.py` (py, 0 symbols)
 - `ablation_study.py` (py, 13 symbols)
 - `apendix_experiments.py` (py, 17 symbols)
@@ -115,7 +115,7 @@ Auto-detected from path patterns, naming conventions, and imported frameworks.
 
 ### data_access
 
-- [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py) (py, 116 symbols)
+- [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py) (py, 116 symbols)
 
 ---
 
@@ -143,7 +143,7 @@ Entry points are scored from `__main__` guards, `main` functions, entry-style na
 
 ### `main.main`
 
-[`src/training/main.py:345`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/training/main.py#L345), score 9: entry-style name `main`; defined in entry file `main.py`; called from the `__main__` guard.
+[`src/training/main.py:345`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/training/main.py#L345), score 9: entry-style name `main`; defined in entry file `main.py`; called from the `__main__` guard.
 
 Call tree:
 
@@ -171,7 +171,7 @@ flowchart LR
 
 ### `batch_size (__main__)`
 
-[`batch_size.py:371`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/batch_size.py#L371), score 8: `if __name__ == "__main__"` guard.
+[`batch_size.py:371`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/batch_size.py#L371), score 8: `if __name__ == "__main__"` guard.
 
 Call tree:
 
@@ -222,7 +222,7 @@ flowchart LR
 
 ### `boltzmann_experiments (__main__)`
 
-[`boltzmann_experiments.py:1097`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/boltzmann_experiments.py#L1097), score 8: `if __name__ == "__main__"` guard.
+[`boltzmann_experiments.py:1097`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/boltzmann_experiments.py#L1097), score 8: `if __name__ == "__main__"` guard.
 
 Call tree:
 
@@ -316,16 +316,16 @@ Most architecturally central files ranked by combined import/export degree and s
 
 | File | Score | Connections | PageRank |
 |------|-------|-------------|----------|
-| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py) | 13.2 | | 0.0000 |
-| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py) | 12.3 | | 0.0000 |
-| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py) | 11.6 | | 0.0000 |
+| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/xray_tensor_diffractometer.py) | 13.2 | | 0.0000 |
+| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py) | 12.3 | | 0.0000 |
+| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py) | 11.6 | | 0.0000 |
 | `all_test_extended.py` | 11.4 | | 0.0000 |
-| [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/unified_hidden_connections_suite.py) | 9.9 | | 0.0000 |
-| [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/percolation_analysis.py) | 9.1 | | 0.0000 |
-| [`mbl_analyzer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/mbl_analyzer.py) | 8.9 | | 0.0000 |
-| [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/gravity.py) | 8.8 | | 0.0000 |
-| [`grain.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/grain.py) | 7.7 | | 0.0000 |
-| [`plank.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/plank.py) | 7.2 | | 0.0000 |
+| [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/unified_hidden_connections_suite.py) | 9.9 | | 0.0000 |
+| [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/percolation_analysis.py) | 9.1 | | 0.0000 |
+| [`mbl_analyzer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/mbl_analyzer.py) | 8.9 | | 0.0000 |
+| [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/gravity.py) | 8.8 | | 0.0000 |
+| [`grain.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/grain.py) | 7.7 | | 0.0000 |
+| [`plank.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/plank.py) | 7.2 | | 0.0000 |
 
 ---
 
@@ -343,7 +343,7 @@ Auto-generated exploration prompts based on graph structure:
 
 ## Force-Graph Explorer
 
-Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
+Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
 
 - Nodes: 137 (external: 73, file: 60, layer: 4)
 - Edges: 677
@@ -373,7 +373,7 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
 
 **Taint Sources:** 1 | **Taint Sinks:** 1 | **Propagation Paths:** 1
 
-- [`menu.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/menu.py) imports `subprocess` (0 hop to [`menu.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/menu.py)) [high]
+- [`menu.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/menu.py) imports `subprocess` (0 hop to [`menu.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/menu.py)) [high]
   Path: menu.py
 
 ---
@@ -394,11 +394,11 @@ Files ranked by combined complexity (symbol count) and centrality (connection co
 | `auto_T_discovery.py` | 0.136 | 0.222 | 0.188 | 18 | 6 |
 | `grokkit_physics.py` | 0.030 | 0.185 | 0.123 | 4 | 5 |
 | `strassen_grokkit.py` | 0.091 | 0.148 | 0.125 | 12 | 4 |
-| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py) | 1.000 | 1.000 | 1.000 | 132 | 27 |
+| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/xray_tensor_diffractometer.py) | 1.000 | 1.000 | 1.000 | 132 | 27 |
 | `all_test_extended.py` | 0.864 | 0.815 | 0.834 | 114 | 22 |
-| [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/percolation_analysis.py) | 0.689 | 0.926 | 0.831 | 91 | 25 |
-| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py) | 0.879 | 0.741 | 0.796 | 116 | 20 |
-| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py) | 0.932 | 0.704 | 0.795 | 123 | 19 |
+| [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/percolation_analysis.py) | 0.689 | 0.926 | 0.831 | 91 | 25 |
+| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py) | 0.879 | 0.741 | 0.796 | 116 | 20 |
+| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py) | 0.932 | 0.704 | 0.795 | 123 | 19 |
 
 ---
 
@@ -410,20 +410,20 @@ Procedural intra-function dataflow findings (zero tokens, regex-based heuristics
 
 | File | Function | Line | Kind | Variable | Description |
 |------|----------|------|------|----------|-------------|
-| [`src/native/strassen_c.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_c.c) | `strassen_recursive` | 72 | `DEAD_STORE` | `hh` | `hh` assigned at line 72 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 32 | `DEAD_STORE` | `M` | `M` assigned at line 32 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 36 | `DEAD_STORE` | `A11` | `A11` assigned at line 36 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 37 | `DEAD_STORE` | `A12` | `A12` assigned at line 37 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 38 | `DEAD_STORE` | `A21` | `A21` assigned at line 38 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 39 | `DEAD_STORE` | `A22` | `A22` assigned at line 39 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 41 | `DEAD_STORE` | `B11` | `B11` assigned at line 41 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 42 | `DEAD_STORE` | `B12` | `B12` assigned at line 42 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 43 | `DEAD_STORE` | `B21` | `B21` assigned at line 43 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 44 | `DEAD_STORE` | `B22` | `B22` assigned at line 44 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 46 | `DEAD_STORE` | `C11` | `C11` assigned at line 46 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 47 | `DEAD_STORE` | `C12` | `C12` assigned at line 47 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 48 | `DEAD_STORE` | `C21` | `C21` assigned at line 48 but never read afterwards. |
-| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c) | `strassen_level` | 49 | `DEAD_STORE` | `C22` | `C22` assigned at line 49 but never read afterwards. |
+| [`src/native/strassen_c.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_c.c) | `strassen_recursive` | 72 | `DEAD_STORE` | `hh` | `hh` assigned at line 72 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 32 | `DEAD_STORE` | `M` | `M` assigned at line 32 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 36 | `DEAD_STORE` | `A11` | `A11` assigned at line 36 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 37 | `DEAD_STORE` | `A12` | `A12` assigned at line 37 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 38 | `DEAD_STORE` | `A21` | `A21` assigned at line 38 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 39 | `DEAD_STORE` | `A22` | `A22` assigned at line 39 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 41 | `DEAD_STORE` | `B11` | `B11` assigned at line 41 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 42 | `DEAD_STORE` | `B12` | `B12` assigned at line 42 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 43 | `DEAD_STORE` | `B21` | `B21` assigned at line 43 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 44 | `DEAD_STORE` | `B22` | `B22` assigned at line 44 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 46 | `DEAD_STORE` | `C11` | `C11` assigned at line 46 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 47 | `DEAD_STORE` | `C12` | `C12` assigned at line 47 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 48 | `DEAD_STORE` | `C21` | `C21` assigned at line 48 but never read afterwards. |
+| [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c) | `strassen_level` | 49 | `DEAD_STORE` | `C22` | `C22` assigned at line 49 but never read afterwards. |
 
 ---
 
@@ -487,12 +487,12 @@ Files sorted by how many other files would be affected if they changed. High-imp
 
 | File | Direct Dependents | Transitive Dependents | Total Impact |
 |------|------------------|----------------------|--------------|
-| [`app.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/app.py) | 0 | 0 | 0 |
-| [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/batch_size.py) | 0 | 0 | 0 |
-| [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/boltzmann_experiments.py) | 0 | 0 | 0 |
-| [`compute_gns_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/compute_gns_checkpoints.py) | 0 | 0 | 0 |
-| [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/crystallography.py) | 0 | 0 | 0 |
-| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py) | 0 | 0 | 0 |
+| [`app.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/app.py) | 0 | 0 | 0 |
+| [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/batch_size.py) | 0 | 0 | 0 |
+| [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/boltzmann_experiments.py) | 0 | 0 | 0 |
+| [`compute_gns_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/compute_gns_checkpoints.py) | 0 | 0 | 0 |
+| [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/crystallography.py) | 0 | 0 | 0 |
+| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py) | 0 | 0 | 0 |
 | `ablation_8192.py` | 0 | 0 | 0 |
 | `ablation_study.py` | 0 | 0 | 0 |
 | `apendix_experiments.py` | 0 | 0 | 0 |
@@ -522,14 +522,14 @@ Automatically suggested linting and security rules based on patterns detected in
 
 Files with no documentation or low connectivity. These are candidates for documentation investment or cleanup.
 
-- [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py) (123 symbols, no doc)
+- [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py) (123 symbols, no doc)
 - `ablation_8192.py` (0 symbols, no doc)
-- [`grain.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/grain.py) (77 symbols, no doc)
-- [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/gravity.py) (88 symbols, no doc)
-- [`install.sh`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/install.sh) (0 symbols, no doc)
-- [`measure_strassen.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/measure_strassen.py) (0 symbols, no doc)
-- [`purity_index.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/purity_index.py) (56 symbols, no doc)
-- [`scrodingger.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/scrodingger.py) (70 symbols, no doc)
+- [`grain.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/grain.py) (77 symbols, no doc)
+- [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/gravity.py) (88 symbols, no doc)
+- [`install.sh`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/install.sh) (0 symbols, no doc)
+- [`measure_strassen.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/measure_strassen.py) (0 symbols, no doc)
+- [`purity_index.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/purity_index.py) (56 symbols, no doc)
+- [`scrodingger.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/scrodingger.py) (70 symbols, no doc)
 
 ---
 
@@ -882,7 +882,7 @@ graph LR
 
 Auto-generated Mermaid class diagrams from parsed class-level symbols, split into groups of at most 6 classes so each diagram stays readable. Per-module class diagrams with exact members live in `readmenator-apidocs/modules/`.
 
-#### [`app.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/app.py)
+#### [`app.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/app.py)
 
 ```mermaid
 classDiagram
@@ -894,7 +894,7 @@ classDiagram
   }
 ```
 
-#### [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/batch_size.py)
+#### [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/batch_size.py)
 
 ```mermaid
 classDiagram
@@ -1057,7 +1057,7 @@ classDiagram
   }
 ```
 
-#### [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/boltzmann_experiments.py)
+#### [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/boltzmann_experiments.py)
 
 ```mermaid
 classDiagram
@@ -1168,7 +1168,7 @@ classDiagram
   }
 ```
 
-#### [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/crystallography.py)
+#### [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/crystallography.py)
 
 ```mermaid
 classDiagram
@@ -1318,7 +1318,7 @@ classDiagram
   }
 ```
 
-#### [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py)
+#### [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py)
 
 ```mermaid
 classDiagram
@@ -1836,7 +1836,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 ### C (3 files)
 
 #### `strassen_c.c`
-**Path:** [`src/native/strassen_c.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_c.c)
+**Path:** [`src/native/strassen_c.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_c.c)
 
 **Functions:**
 - `alloc_matrix` (line 15) `static float* alloc_matrix(int n)` - *Strassen Matrix Multiplication - C Implementation Author: grisun0  Compila: gcc -O3 -ffast-math -march=native -shared -fPIC -o libstrassen.so strassen_c.c  #include <stdlib.h> #include <string.h> #include <stdio.h> #define THRESHOLD 64 /* Allocate matrix*
@@ -1853,7 +1853,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `THRESHOLD` (line 12) `#define THRESHOLD`
 
 #### `strassen_optimal.c`
-**Path:** [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_optimal.c)
+**Path:** [`src/native/strassen_optimal.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_optimal.c)
 
 **Functions:**
 - `strassen_level` (line 18) `static void strassen_level(float* C, float* A, float* B, int n, 
@@ -1864,7 +1864,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `STRASSEN_THRESHOLD` (line 15) `#define STRASSEN_THRESHOLD`
 
 #### `strassen_turbo.c`
-**Path:** [`src/native/strassen_turbo.c`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/native/strassen_turbo.c)
+**Path:** [`src/native/strassen_turbo.c`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/native/strassen_turbo.c)
 
 **Functions:**
 - `alloc_matrix` (line 25) `static inline float* alloc_matrix(int n)` - *Compile: gcc -O3 -ffast-math -march=native -fopenmp -mavx2 -shared -fPIC -o libstrassen_turbo.so strassen_turbo.c  #include <stdlib.h> #include <string.h> #include <stdio.h> #include <omp.h> #include <immintrin.h> #define THRESHOLD 128 #define BLOCK_SIZE 32 #define ALIGN 32 /* Aligned allocation*
@@ -1889,8 +1889,8 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 
 ### PY (56 files)
 
-#### [`app.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/app.py)
-**Path:** [`app.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/app.py)
+#### [`app.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/app.py)
+**Path:** [`app.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/app.py)
 **File Doc:** *app.py  Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación: xx/xx/xxxx Licencia: GPL v3  Descripción:*
 
 **Classes:**
@@ -1900,8 +1900,8 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `__init__` (line 25) `def __init__(self, rank)`
 - `forward` (line 31) `def forward(self, A, B)`
 
-#### [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/batch_size.py)
-**Path:** [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/batch_size.py)
+#### [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/batch_size.py)
+**Path:** [`batch_size.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/batch_size.py)
 **File Doc:** *StrassenPlanckCalculator - Extended with Batch Size Thermodynamics  Calculates effective Planck constant (h_bar) from Strassen model checkpoints and derives optimal batch size from quantum-thermodynamic principles.  Physics implemented: - Batch size as inverse temperature: Var(∇L) ∝ 1/B - Quantum noise quantization: ⟨(δ∇L)²⟩ ∼ ℏ_eff/B - Saturation condition: B_sat ≈ ℏ_eff/Δ_struct - Optimal batch size: B_opt ≈ ℏ_eff/‖∇L‖²_det*
 
 **Classes:**
@@ -1951,8 +1951,8 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `analyze_checkpoint` (line 297) `def analyze_checkpoint(self, path, device)`
 - `analyze_directory` (line 323) `def analyze_directory(self, directory, device, pattern)`
 
-#### [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/boltzmann_experiments.py)
-**Path:** [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/boltzmann_experiments.py)
+#### [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/boltzmann_experiments.py)
+**Path:** [`boltzmann_experiments.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/boltzmann_experiments.py)
 
 **Classes:**
 - `Config` (line 19) `class Config`
@@ -2020,16 +2020,16 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `_measure_uncertainty` (line 903) `def _measure_uncertainty(self, coeffs, basis)`
 - `_plot_uncertainty_distribution` (line 914) `def _plot_uncertainty_distribution(self, coeffs, symmetry_basis, ckpt_name)`
 
-#### [`compute_gns_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/compute_gns_checkpoints.py)
-**Path:** [`compute_gns_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/compute_gns_checkpoints.py)
+#### [`compute_gns_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/compute_gns_checkpoints.py)
+**Path:** [`compute_gns_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/compute_gns_checkpoints.py)
 **File Doc:** *compute_gns_by_batch.py*
 
 **Functions:**
 - `estimate_gns` (line 11) `def estimate_gns(model, batch_size, num_batches)`
 - `main` (line 37) `def main()`
 
-#### [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/crystallography.py)
-**Path:** [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/crystallography.py)
+#### [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/crystallography.py)
+**Path:** [`crystallography.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/crystallography.py)
 **File Doc:** *Cristalografo para Strassen - VERSIÓN DEFINITIVA CORREGIDA - Índice normalizado a [0,1] - Manejo de κ=inf como caso especial - Umbrales de grado basados en δ - Visualización mejorada*
 
 **Classes:**
@@ -2083,8 +2083,8 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `_save_report` (line 506) `def _save_report(self, report)`
 - `compute` (line 525) `def compute(model)` - *Computa LC basado en Can't Stop Won't Stop paper*
 
-#### [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py)
-**Path:** [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py)
+#### [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py)
+**Path:** [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py)
 
 **Classes:**
 - `AnalysisConfig` (line 24) `class AnalysisConfig`
@@ -2216,12 +2216,12 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `_generate_text_report` (line 1473) `def _generate_text_report(self, summary, output_dir)`
 
 #### `ablation_8192.py`
-**Path:** [`experiments/ablation/ablation_8192.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/ablation/ablation_8192.py)
+**Path:** [`experiments/ablation/ablation_8192.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/ablation/ablation_8192.py)
 
 *No symbols extracted*
 
 #### `ablation_study.py`
-**Path:** [`experiments/ablation/ablation_study.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/ablation/ablation_study.py)
+**Path:** [`experiments/ablation/ablation_study.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/ablation/ablation_study.py)
 **File Doc:** *ABLACIÓN RIGUROSA - Strassen vs OpenBLAS ========================================= Protocolo científico: 1. Múltiples runs por configuración (N_RUNS = 5) 2. Warm-up runs descartados 3. Estadísticas: media, std, min, max 4. Control de variables: mismas matrices, misma seed 5. Medición de error numérico*
 
 **Classes:**
@@ -2244,7 +2244,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `mean_gflops` (line 51) `def mean_gflops(self)`
 
 #### `apendix_experiments.py`
-**Path:** [`experiments/apendix_experiments.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/apendix_experiments.py)
+**Path:** [`experiments/apendix_experiments.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/apendix_experiments.py)
 **File Doc:** *Experiments for Paper Validation =================================  This script runs the experiments described in the paper: 1. Phase Diagram: S(theta) success rate vs (Batch Size, Epochs) 2. Grokking Curves: Train/Test loss dynamics 3. Gradient Covariance: kappa(Sigma) vs Batch Size 4. Batch Size Effect: Statistical analysis across seeds  Metrics: S(theta) in {0,1}: Discretization success delta(theta): Distance to integers kappa(Sigma): Gradient covariance condition number  Author: grisun0 License: AGPL v3*
 
 **Classes:**
@@ -2271,7 +2271,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `count_active` (line 83) `def count_active(self, threshold)`
 
 #### `cache_analysis_v2.py`
-**Path:** [`experiments/cache_analysis_v2.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/cache_analysis_v2.py)
+**Path:** [`experiments/cache_analysis_v2.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/cache_analysis_v2.py)
 **File Doc:** *Corrected cache analysis including model parameters and optimizer state.*
 
 **Functions:**
@@ -2298,7 +2298,7 @@ Total per-sample: ~40 floats x 2 (forward+backward) = 80 floats = 320 bytes
 Total training memory = model + optimizer + batch*
 
 #### `all_test_extended.py`
-**Path:** [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/all_test_extended.py)
+**Path:** [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/all_test_extended.py)
 **File Doc:** *Enhanced Grokking Experiments Script  This script extends the original grokking experiments to address seven open questions from reviewer feedback. The implementation follows SOLID principles and provides comprehensive metrics, checkpointing, and a modular architecture.  Author: grisun0  Architecture Notes: - Based on analyzed code from github.com/grisuno/strass_strassen - BilinearModel: U[d_vocab, rank], V[d_vocab, rank], W[rank, d_vocab] - Input: (batch, 2, d_vocab) where [:,0] is flattened A, [:,1] is flattened B - Output: (batch, d_vocab) - flattened C matrix*
 
 **Classes:**
@@ -2439,7 +2439,7 @@ Forward:
 - `_generate_summary` (line 1379) `def _generate_summary(self)`
 
 #### `exp1_covariance_spectrometry.py`
-**Path:** [`experiments/extended_experiments/exp1_covariance_spectrometry.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/exp1_covariance_spectrometry.py)
+**Path:** [`experiments/extended_experiments/exp1_covariance_spectrometry.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/exp1_covariance_spectrometry.py)
 **File Doc:** *EXPERIMENT 1: Gradient Covariance Spectrometry (CRITICAL) ========================================================== Measures κ(Σₜ) = λ_max / λ_min of gradient covariance matrix across training time. This is the KEY experiment to validate the Gradient Covariance Hypothesis.  Author: MiniMax Agent*
 
 **Classes:**
@@ -2470,7 +2470,7 @@ Returns:
 Returns: gradients shape [batch_size, num_parameters]*
 
 #### `exp2_noise_ablation.py`
-**Path:** [`experiments/extended_experiments/exp2_noise_ablation.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/exp2_noise_ablation.py)
+**Path:** [`experiments/extended_experiments/exp2_noise_ablation.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/exp2_noise_ablation.py)
 **File Doc:** *EXPERIMENT 2: Gradient Noise Injection (Robustness Ablation) ============================================================== Tests whether the "Grokking" phase corresponds to increased robustness against gradient noise vs weight noise.  Treatments: A: Gradient noise during training (ε ~ N(0, σ²) added to gradients) B: Weight noise before discretization (perturbation before evaluation) C: Structured noise (by eigenvectors of Σ)  Author: MiniMax Agent*
 
 **Classes:**
@@ -2503,7 +2503,7 @@ Tests whether damage is isotropic or aligned with gradient covariance directions
 - `compute_accuracy` (line 91) `def compute_accuracy(self, A, B, threshold)` - *Compute accuracy (proportion of predictions within threshold).*
 
 #### `exp3_prospective_prediction.py`
-**Path:** [`experiments/extended_experiments/exp3_prospective_prediction.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/exp3_prospective_prediction.py)
+**Path:** [`experiments/extended_experiments/exp3_prospective_prediction.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/exp3_prospective_prediction.py)
 **File Doc:** *EXPERIMENT 3: Prospective κ Prediction (Causality Test) ======================================================== Tests whether κ(Σₜ) measured EARLY in training predicts FINAL success.  This is the STRONGEST test of the Gradient Covariance Hypothesis: - If κ low at epoch 50 → trajectory → discretization probable - If κ is just a correlate → no predictive power  Protocol: 1. Measure κ at epoch T (e.g., 50-100) 2. PREDICT which runs will discretize (before seeing final result) 3. Complete training 4. Verify if prediction was correct 5. Compute ROC/AUC of κ as predictor  Author: MiniMax Agent*
 
 **Classes:**
@@ -2537,7 +2537,7 @@ This tests if early-stage κ predicts final-stage success.*
 - `is_grokked` (line 107) `def is_grokked(self, margin_threshold, active_slots_target)` - *Check if model has grokked (discretized with low error).*
 
 #### `exp4_trajectory_perturbation.py`
-**Path:** [`experiments/extended_experiments/exp4_trajectory_perturbation.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/exp4_trajectory_perturbation.py)
+**Path:** [`experiments/extended_experiments/exp4_trajectory_perturbation.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/exp4_trajectory_perturbation.py)
 **File Doc:** *EXPERIMENT 4: Direct Trajectory Perturbation (Fix B=64) ========================================================= Tests whether the optimization trajectory is stable to perturbations.  Claim: "same solution, different trajectory" → success/failure.  Protocol: - Fix B = 64 (in optimal range) - Treatment A: Standard initialization (symmetric) - Treatment B: Initialization + early perturbation - Treatment C: Learning rate schedule modified  Author: MiniMax Agent*
 
 **Classes:**
@@ -2568,13 +2568,13 @@ Since we can't retrain, we simulate the effect of perturbations by:
 - `cosine_similarity` (line 110) `def cosine_similarity(self, other_params)` - *Compute cosine similarity between current weights and target weights.*
 
 #### `exp5_discreteness_attractors.py`
-**Path:** [`experiments/extended_experiments/exp5_discreteness_attractors.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/exp5_discreteness_attractors.py)
+**Path:** [`experiments/extended_experiments/exp5_discreteness_attractors.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/exp5_discreteness_attractors.py)
 **File Doc:** *EXPERIMENT 5: Discreteness Attractors Measurement =================================================== Characterizes whether weights converge toward discrete basins.  Protocol: 1. Post-training analysis on successful runs: - Compute Hessian at final solution - Perturb along eigenvectors - Measure how discretization margin changes  2. Basin volume measurement: - Maximum sphere around θ where δ < 0.1 - Compare basin size vs batch size  3. Discrete structure stability: - Fine-tuning from discrete weights - Do they return to discrete or diverge?  Author: MiniMax Agent*
 
 *No symbols extracted*
 
 #### `run_all_experiments.py`
-**Path:** [`experiments/extended_experiments/run_all_experiments.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/run_all_experiments.py)
+**Path:** [`experiments/extended_experiments/run_all_experiments.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/run_all_experiments.py)
 **File Doc:** *Robust Runner for Reviewer Experiments ======================================= Handles various checkpoint formats and numerical issues.*
 
 **Classes:**
@@ -2598,7 +2598,7 @@ Since we can't retrain, we simulate the effect of perturbations by:
 - `compute_discretization_margin` (line 88) `def compute_discretization_margin(self)`
 
 #### `validate2.py`
-**Path:** [`experiments/extended_experiments/validate2.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/validate2.py)
+**Path:** [`experiments/extended_experiments/validate2.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/validate2.py)
 **File Doc:** *================================================================================ BATERÍA DE EXPERIMENTOS DE VALIDACIÓN - RESPUESTA A REVISOR ================================================================================  Script completo para validar los experimentos del paper usando checkpoints PRE-GROKKED del repositorio strass_strassen.  Experimentos incluidos: 1. Local Complexity (LC) vs Época - Métrica de progreso 2. Poda Iterativa + Fine-tuning - Verificación de cuenca discreta (δ < 0.1) 3. Curvas ROC con Bootstrap CI - Validación estadística  El script usa checkpoints ya grokkeados (accuracy ≈ 100%) para evitar el problema de entrenar desde cero modelos que nunca grokkean.  Autor: grisun0 Fecha: 2026-01-22 ================================================================================*
 
 **Classes:**
@@ -2800,7 +2800,7 @@ Returns:
 - `run_all_experiments` (line 2235) `def run_all_experiments(self, checkpoint_path)` - *Ejecutar suite completa de experimentos.*
 
 #### `generate_figures.py`
-**Path:** [`experiments/generate_figures.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/generate_figures.py)
+**Path:** [`experiments/generate_figures.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/generate_figures.py)
 **File Doc:** *Algorithmic Invariance: Experimental Visualizations Generates publication-quality figures from real experimental data. Author: Matrix Agent*
 
 **Functions:**
@@ -2815,7 +2815,7 @@ Returns:
 - `main` (line 623) `def main()`
 
 #### `coherence_analysis.py`
-**Path:** [`experiments/statistics/coherence_analysis.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/statistics/coherence_analysis.py)
+**Path:** [`experiments/statistics/coherence_analysis.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/statistics/coherence_analysis.py)
 **File Doc:** *ANÁLISIS DE COHERENCIA TEMPORAL ================================ Medición de la estabilidad del algoritmo Strassen.*
 
 **Functions:**
@@ -2823,7 +2823,7 @@ Returns:
 - `run_coherence_analysis` (line 42) `def run_coherence_analysis()`
 
 #### `rigorous_experiment.py`
-**Path:** [`experiments/statistics/rigorous_experiment.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/statistics/rigorous_experiment.py)
+**Path:** [`experiments/statistics/rigorous_experiment.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/statistics/rigorous_experiment.py)
 **File Doc:** *Rigorous Statistical Validation of Algorithmic Invariance  Addressing reviewer concerns: 1. Sample size: n≥5 seeds × 3 runs = 15 observations per cell 2. Full ANOVA with SS, df, MS, F, p 3. Pre-registered hypotheses 4. Complete hyperparameter reporting 5. Proper benchmarking with outlier elimination  Author: Matrix Agent*
 
 **Classes:**
@@ -2857,7 +2857,7 @@ Compare to null model: Var(loss) = α/B + γ*
 - `forward` (line 124) `def forward(self, x)`
 
 #### `benchmark.py`
-**Path:** [`experiments/validation/benchmark.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/validation/benchmark.py)
+**Path:** [`experiments/validation/benchmark.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/validation/benchmark.py)
 **File Doc:** *LÍMITE DE RUIDO DE GRADIENTE COMPUTACIONAL - BENCHMARK =========================================== Análisis del punto donde Strassen deja de ser realizable.*
 
 **Functions:**
@@ -2866,7 +2866,7 @@ Compare to null model: Var(loss) = α/B + γ*
 - `run_planck_analysis` (line 59) `def run_planck_analysis()` - *Ejecuta el análisis del Límite de Planck.*
 
 #### `validation_experiments.py`
-**Path:** [`experiments/validation_experiments.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/validation_experiments.py)
+**Path:** [`experiments/validation_experiments.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/validation_experiments.py)
 **File Doc:** *Validation experiments for algorithmic invariance paper. Runs: uniqueness test, noise stability, grokking dynamics visualization.*
 
 **Functions:**
@@ -2881,7 +2881,7 @@ Compare to null model: Var(loss) = α/B + γ*
 - `convert_types` (line 313) `def convert_types(obj)`
 
 #### `verify_checkpoints.py`
-**Path:** [`experiments/verify_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/verify_checkpoints.py)
+**Path:** [`experiments/verify_checkpoints.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/verify_checkpoints.py)
 **File Doc:** *Checkpoint Verification and Zero-Shot Expansion Test =====================================================  This script verifies trained checkpoints and tests zero-shot expansion from 2x2 to 64x64 matrices using the two-phase protocol.  Metrics: S(theta): Binary success indicator (1 if discretization succeeds) delta(theta): Distance to integers ||theta - Q(theta)||_inf Expansion error: Max relative error at each scale  Author: grisun0 License: AGPL v3*
 
 **Classes:**
@@ -2903,8 +2903,8 @@ Compare to null model: Var(loss) = α/B + γ*
 - `forward` (line 34) `def forward(self, A, B)`
 - `get_discrete_coefficients` (line 44) `def get_discrete_coefficients(self)`
 
-#### [`experimetn2.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experimetn2.py)
-**Path:** [`experimetn2.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experimetn2.py)
+#### [`experimetn2.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experimetn2.py)
+**Path:** [`experimetn2.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experimetn2.py)
 **File Doc:** *Unified Hidden Connections Suite - Physical ML Lab (Falsification and Rigor) ============================================================================= An experimental suite designed to test five hidden connections in the Strassen-Strassen bilinear neural network architecture. This framework implements exact models, true complex-valued operators, and rigorous Hessian spectroscopy to separate metaphorical claims from mathematical physics.  Author: Physical ML Lab Year: 2026 License: AGPL v3*
 
 **Classes:**
@@ -2985,8 +2985,8 @@ mechanisms via element-wise versus slot-wise pruning.*
 - `__init__` (line 701) `def __init__(self, config)`
 - `execute_all` (line 712) `def execute_all(self)`
 
-#### [`fermi.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/fermi.py)
-**Path:** [`fermi.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/fermi.py)
+#### [`fermi.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/fermi.py)
+**Path:** [`fermi.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/fermi.py)
 
 **Classes:**
 - `FermiConfig` (line 19) `class FermiConfig`
@@ -3062,8 +3062,8 @@ mechanisms via element-wise versus slot-wise pruning.*
 - `_generate_text_report` (line 686) `def _generate_text_report(self, summary, output_dir)`
 - `plot_band_structures` (line 724) `def plot_band_structures(self, all_results, output_dir)` - *Generate comparison plots of band structures across checkpoints.*
 
-#### [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py)
-**Path:** [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py)
+#### [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py)
+**Path:** [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py)
 **File Doc:** *Riemann-Strassen Crystallization Framework v3.0 ================================================  Unified framework for seed prospecting and long-term training of Strassen algorithm crystallization via geometric flow theory and phase transitions.  Theoretical Framework: - delta (discretization margin) as primary crystallization metric - kappa (gradient covariance condition number) as order parameter - tau coupled to effective noise scale (GNS) - Perelman entropy for thermodynamic analysis - Adaptive quantization pressure based on system state  Modes: - prospect: Fast seed mining to identify crystallization candidates - train: Long-term training with full thermodynamic metrics  Repository: https://github.com/grisuno/strass_strassen*
 
 **Classes:**
@@ -3189,8 +3189,8 @@ Compatible fraction approach → log(volume) can be negative.*
 - `__init__` (line 1967) `def __init__(self, config)`
 - `calculate` (line 1970) `def calculate(self, model, gradient_covariance)` - *Calculate effective Planck constant and temperature.*
 
-#### [`grain.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/grain.py)
-**Path:** [`grain.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/grain.py)
+#### [`grain.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/grain.py)
+**Path:** [`grain.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/grain.py)
 
 **Classes:**
 - `StrassenConfig` (line 25) `class StrassenConfig`
@@ -3275,8 +3275,8 @@ Compatible fraction approach → log(volume) can be negative.*
 - `generate_summary` (line 771) `def generate_summary(self, all_results, output_dir)`
 - `_generate_text_report` (line 797) `def _generate_text_report(self, summary, output_dir)`
 
-#### [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/gravity.py)
-**Path:** [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/gravity.py)
+#### [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/gravity.py)
+**Path:** [`gravity.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/gravity.py)
 
 **Classes:**
 - `ThermodynamicConfig` (line 24) `class ThermodynamicConfig`
@@ -3372,8 +3372,8 @@ Compatible fraction approach → log(volume) can be negative.*
 - `_compute_kappa_correlation` (line 993) `def _compute_kappa_correlation(self, results)`
 - `_generate_text_report` (line 1023) `def _generate_text_report(self, summary, output_dir)`
 
-#### [`grigori_perelmans_ricci_flow.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/grigori_perelmans_ricci_flow.py)
-**Path:** [`grigori_perelmans_ricci_flow.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/grigori_perelmans_ricci_flow.py)
+#### [`grigori_perelmans_ricci_flow.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/grigori_perelmans_ricci_flow.py)
+**Path:** [`grigori_perelmans_ricci_flow.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/grigori_perelmans_ricci_flow.py)
 **File Doc:** *StrassenRicciFlow - Geometric Dynamics and Singularity Analysis  Analyzes neural network checkpoints using Ricci Flow theory. Calculates curvature (Hessian), identifies singularities ("necks"), and derives thermodynamic quantities (Heat Kernel, Entropy) from the spectral geometry.  Architecture: SOLID principles, Tensor-based Ricci analysis, Surgical pruning heuristics*
 
 **Classes:**
@@ -3437,8 +3437,8 @@ In Strassen, the 'bias' slot (8th) often carries the 'noise' or singular connect
 - `analyze_directory` (line 527) `def analyze_directory(self, directory, device, pattern)`
 - `_print_summary` (line 560) `def _print_summary(self, report)`
 
-#### [`hawking_radiation.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/hawking_radiation.py)
-**Path:** [`hawking_radiation.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/hawking_radiation.py)
+#### [`hawking_radiation.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/hawking_radiation.py)
+**Path:** [`hawking_radiation.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/hawking_radiation.py)
 **File Doc:** *HawkingRadiationAnalyzer - Robust Version for Exotic Checkpoints  This version handles checkpoints with: - Custom classes (UnifiedConfig, etc.) that can't be unpickled normally - Nested structures with metadata - Missing delta keys in various locations - Exotic checkpoint formats  Uses custom unpickler and robust migration strategies.*
 
 **Classes:**
@@ -3532,8 +3532,8 @@ Tries multiple loading strategies in order:
 - `items` (line 84) `def items(self)`
 - `get` (line 87) `def get(self, key, default)`
 
-#### [`maxwell_strassen_analysis.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/maxwell_strassen_analysis.py)
-**Path:** [`maxwell_strassen_analysis.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/maxwell_strassen_analysis.py)
+#### [`maxwell_strassen_analysis.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/maxwell_strassen_analysis.py)
+**Path:** [`maxwell_strassen_analysis.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/maxwell_strassen_analysis.py)
 **File Doc:** *maxwell_strassen_analysis.py  Electromagnetic Analysis of Strassen Algorithm Crystallization Applies Maxwell's Equations to distinguish Crystalline (Strassen) phases from Amorphous (Glass) phases in neural network weight distributions.  Implements: - Mapping of weights to 3D Dielectric/Charge lattices. - Solving Electrostatic Potential (Poisson Equation). - Calculating EM Scattering (Bragg peaks vs Rayleigh scattering). - Photonic Entropy and Bandgap analysis.*
 
 **Classes:**
@@ -3663,8 +3663,8 @@ Returns:
 - `analyze_checkpoint` (line 701) `def analyze_checkpoint(self, checkpoint_path, output_dir)` - *Executes the full Maxwellian analysis pipeline on a single checkpoint.*
 - `generate_report` (line 765) `def generate_report(self, results, output_dir)`
 
-#### [`mbl_analyzer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/mbl_analyzer.py)
-**Path:** [`mbl_analyzer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/mbl_analyzer.py)
+#### [`mbl_analyzer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/mbl_analyzer.py)
+**Path:** [`mbl_analyzer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/mbl_analyzer.py)
 **File Doc:** *Remove tqdm dependency and use standard library*
 
 **Classes:**
@@ -3812,13 +3812,13 @@ Returns:
 - `generate_summary` (line 1155) `def generate_summary(self, all_results, output_dir)` - *Generate aggregate summary report.*
 - `_generate_text_report` (line 1188) `def _generate_text_report(self, summary, output_dir)` - *Generate human-readable text report.*
 
-#### [`measure_strassen.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/measure_strassen.py)
-**Path:** [`measure_strassen.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/measure_strassen.py)
+#### [`measure_strassen.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/measure_strassen.py)
+**Path:** [`measure_strassen.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/measure_strassen.py)
 
 *No symbols extracted*
 
-#### [`menu.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/menu.py)
-**Path:** [`menu.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/menu.py)
+#### [`menu.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/menu.py)
+**Path:** [`menu.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/menu.py)
 **File Doc:** *Unified Menu for Strassen Algorithmic Crystallization Experiments ================================================================  Interactive navigator for all training, experiments, analysis, benchmarks, and physics-inspired scripts in this repository.  Usage: python menu.py*
 
 **Functions:**
@@ -3832,8 +3832,8 @@ Returns:
 - `show_category` (line 433) `def show_category(cat)`
 - `main_menu` (line 473) `def main_menu()`
 
-#### [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/percolation_analysis.py)
-**Path:** [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/percolation_analysis.py)
+#### [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/percolation_analysis.py)
+**Path:** [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/percolation_analysis.py)
 
 **Classes:**
 - `PercolationConfiguration` (line 31) `class PercolationConfiguration`
@@ -3948,8 +3948,8 @@ persistent_load for tensor storage) fully intact.*
 - `get_coefficients` (line 135) `def get_coefficients(self)`
 - `get_flat_parameters` (line 141) `def get_flat_parameters(self)`
 
-#### [`plank.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/plank.py)
-**Path:** [`plank.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/plank.py)
+#### [`plank.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/plank.py)
+**Path:** [`plank.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/plank.py)
 **File Doc:** *StrassenPlanckCalculator - Unified Checkpoint Analysis and Planck Constant Calculation  Calculates effective Planck constant (h_bar) from Strassen model checkpoints using crystallographic metrics and quantum-inspired thermodynamic analysis.  Architecture: SOLID principles, parametric configuration, comprehensive metrics*
 
 **Classes:**
@@ -4089,8 +4089,8 @@ Returns:
 - `_count_grades` (line 1247) `def _count_grades(self, summaries)` - *Count distribution of grades.*
 - `generate_visualizations` (line 1255) `def generate_visualizations(self, results)` - *Generate visualization plots.*
 
-#### [`purity_index.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/purity_index.py)
-**Path:** [`purity_index.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/purity_index.py)
+#### [`purity_index.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/purity_index.py)
+**Path:** [`purity_index.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/purity_index.py)
 
 **Classes:**
 - `PurityConfig` (line 19) `class PurityConfig`
@@ -4154,8 +4154,8 @@ Returns:
 - `generate_summary` (line 537) `def generate_summary(self, all_results, output_dir)`
 - `_generate_text_report` (line 574) `def _generate_text_report(self, summary, output_dir)`
 
-#### [`scrodingger.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/scrodingger.py)
-**Path:** [`scrodingger.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/scrodingger.py)
+#### [`scrodingger.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/scrodingger.py)
+**Path:** [`scrodingger.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/scrodingger.py)
 
 **Classes:**
 - `SchrodingerConfig` (line 19) `class SchrodingerConfig`
@@ -4234,7 +4234,7 @@ Returns:
 - `_generate_text_report` (line 718) `def _generate_text_report(self, summary, output_dir)`
 
 #### `benchmark_final.py`
-**Path:** [`src/benchmarks/benchmark_final.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/benchmarks/benchmark_final.py)
+**Path:** [`src/benchmarks/benchmark_final.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/benchmarks/benchmark_final.py)
 **File Doc:** *BENCHMARK FINAL: Strassen Hybrid vs NumPy BLAS ============================================== La prueba definitiva: ¿Puede nuestro modelo Grokkeado + optimizaciones BLAS superar al método tradicional?  Author: Matrix Agent*
 
 **Functions:**
@@ -4244,7 +4244,7 @@ Returns:
 - `main` (line 80) `def main()`
 
 #### `benchmark_scientific.py`
-**Path:** [`src/benchmarks/benchmark_scientific.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/benchmarks/benchmark_scientific.py)
+**Path:** [`src/benchmarks/benchmark_scientific.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/benchmarks/benchmark_scientific.py)
 **File Doc:** *SCIENTIFIC BENCHMARK: Strassen AVX-512 vs OpenBLAS =================================================== Generates raw data for scientific analysis. All measurements in milliseconds with statistical analysis.*
 
 **Functions:**
@@ -4255,7 +4255,7 @@ Returns:
 - `main` (line 91) `def main()`
 
 #### `benchmark_strassen.py`
-**Path:** [`src/benchmarks/benchmark_strassen.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/benchmarks/benchmark_strassen.py)
+**Path:** [`src/benchmarks/benchmark_strassen.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/benchmarks/benchmark_strassen.py)
 **File Doc:** *Strassen Zero-Shot Expansion Benchmark ====================================== Tests Strassen algorithm across multiple matrix resolutions using the same 2x2 grokked operator recursively.  Author: grisun0*
 
 **Classes:**
@@ -4272,7 +4272,7 @@ Returns:
 - `main` (line 322) `def main()`
 
 #### `strassen_numpy.py`
-**Path:** [`src/benchmarks/strassen_numpy.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/benchmarks/strassen_numpy.py)
+**Path:** [`src/benchmarks/strassen_numpy.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/benchmarks/strassen_numpy.py)
 **File Doc:** *Strassen Matrix Multiplication - NumPy Optimized ================================================= Zero-shot expansion using the grokked 2x2 operator.  Author: grisun0*
 
 **Functions:**
@@ -4284,7 +4284,7 @@ This is faster because NumPy matmul is highly optimized for small matrices.*
 - `multiplication_count` (line 112) `def multiplication_count(n)` - *Count multiplications used by Strassen.*
 
 #### `auto_T_discovery.py`
-**Path:** [`src/discovery/auto_T_discovery.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/discovery/auto_T_discovery.py)
+**Path:** [`src/discovery/auto_T_discovery.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/discovery/auto_T_discovery.py)
 **File Doc:** *Automatic Discovery of Expansion Operator T(W)  Given a converged weight operator W_n, this algorithm automatically discovers the deterministic expansion operator T that maps W_n -> W_{n'} preserving algorithmic invariance.  Key insight: T preserves the dominant singular subspace and exploits discovered symmetries in the weight structure.  Author: grisun0*
 
 **Classes:**
@@ -4330,7 +4330,7 @@ Returns:
 - `_validate_expansion` (line 290) `def _validate_expansion(self, expanded, structure)` - *Validate that expansion preserves key invariants*
 
 #### `convergence_theory.py`
-**Path:** [`src/training/convergence_theory.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/training/convergence_theory.py)
+**Path:** [`src/training/convergence_theory.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/training/convergence_theory.py)
 **File Doc:** *Convergence Theory for Algorithmic Invariance  This module addresses the reviewer's key criticisms: 1. Computable κ_eff via Hutchinson trace estimation 2. Formal convergence theorem with proof sketch 3. ε_hw(B, T) extended model  Author: grisun0*
 
 **Classes:**
@@ -4412,7 +4412,7 @@ Interpretation:
 - `forward` (line 354) `def forward(self, x)`
 
 #### `grokkit_physics.py`
-**Path:** [`src/training/grokkit_physics.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/training/grokkit_physics.py)
+**Path:** [`src/training/grokkit_physics.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/training/grokkit_physics.py)
 **File Doc:** *Grokkit Physics Validation ========================== Empirical verification of the "physical laws" of algorithmic learning:  Theoretical Predictions (Grokkit Formalism): - Planck Constant: ℏ ≈ 0.012 (CV of execution times) - Critical Size: N_c = 4096 (phase transition point) - Asymptotic Speedup: 1.95x at N=8192  We measure: 1. Order Parameter (ψ): Speedup = t_numpy / t_strassen 2. Planck Constant (ℏ): CV = σ/μ of execution times 3. Coherence Length (ξ): Stability of the speedup across runs 4. Phase Transition: Sharp emergence of advantage at N_c*
 
 **Functions:**
@@ -4426,7 +4426,7 @@ Uses the maximum derivative of speedup curve.*
 - `main` (line 148) `def main()`
 
 #### `main.py`
-**Path:** [`src/training/main.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/training/main.py)
+**Path:** [`src/training/main.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/training/main.py)
 **File Doc:** *STRASSEN DISCOVERY: Descubrimiento de algoritmo de 7 multiplicaciones ====================================================================== Framework GOGF para descubrir algoritmos equivalentes a Strassen mediante enmascaramiento progresivo de slots.  Uso: python main.py  Resultados: - 7 slots activos (1 eliminado) - Loss ~0 (precisión perfecta) - 100% accuracy*
 
 **Classes:**
@@ -4463,7 +4463,7 @@ A, B: (batch, 4, 4) -> C: (batch, 4, 4)*
 - `train` (line 280) `def train(self)`
 
 #### `main_pure_math.py`
-**Path:** [`src/training/main_pure_math.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/training/main_pure_math.py)
+**Path:** [`src/training/main_pure_math.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/training/main_pure_math.py)
 **File Doc:** *Strassen Discovery - Pure Mathematics v2 ========================================= Descubre Strassen (7 multiplicaciones) usando SOLO matemáticas. Estrategia: L1 progresiva para eliminar un slot naturalmente.  Autor: grisun0*
 
 **Classes:**
@@ -4486,7 +4486,7 @@ C_ij = sum_r W[ij,r] * (U[r,:] @ a) * (V[r,:] @ b)*
 - `active_count` (line 54) `def active_count(self, thresh)`
 
 #### `strassen_core.py`
-**Path:** [`src/training/strassen_core.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/training/strassen_core.py)
+**Path:** [`src/training/strassen_core.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/training/strassen_core.py)
 **File Doc:** *Strassen Matrix Multiplication via Grokked Tensor Decomposition Author: grisun0*
 
 **Functions:**
@@ -4497,7 +4497,7 @@ C_ij = sum_r W[ij,r] * (U[r,:] @ a) * (V[r,:] @ b)*
 - `multiplication_count` (line 82) `def multiplication_count(n)`
 
 #### `strassen_grokkit.py`
-**Path:** [`src/training/strassen_grokkit.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/training/strassen_grokkit.py)
+**Path:** [`src/training/strassen_grokkit.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/training/strassen_grokkit.py)
 **File Doc:** *Strassen Discovery via Grokkit Framework ========================================= Usa el teorema de Grokkit para descubrir Strassen con: - WD (Weight Decay) como presión del motor térmico - LC (Linear Combination) -> 1 - SP (Sparsity) -> 0 - Accuracy -> 100% - Loss -> 0  El operador grokkeado debe cristalizar en la solución de rango 7.  Autor: Matrix Agent*
 
 **Classes:**
@@ -4537,7 +4537,7 @@ SP = (slots_activos - 7) / rank para normalizar*
 - `count_active` (line 108) `def count_active(self, threshold)` - *Cuenta slots activos.*
 
 #### `train_strassen.py`
-**Path:** [`src/training/train_strassen.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/src/training/train_strassen.py)
+**Path:** [`src/training/train_strassen.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/src/training/train_strassen.py)
 **File Doc:** *Strassen Coefficient Discovery via Thermodynamic Grokking ========================================================== Discovers the rank-7 tensor decomposition for 2x2 matrix multiplication using Weight Decay as thermodynamic pressure.  The operator crystallizes into Strassen's algorithm: - LC (Linear Combination) -> 1 - SP (Sparsity) -> 0 (7 active slots) - Accuracy -> 100% - Loss -> 0  Author: grisun0*
 
 **Classes:**
@@ -4576,8 +4576,8 @@ c22 = M1 - M2 + M3 + M6*
 - `slot_importance` (line 50) `def slot_importance(self)`
 - `count_active` (line 56) `def count_active(self, threshold)`
 
-#### [`superposition.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/superposition.py)
-**Path:** [`superposition.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/superposition.py)
+#### [`superposition.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/superposition.py)
+**Path:** [`superposition.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/superposition.py)
 
 **Classes:**
 - `Config` (line 23) `class Config` - *Configuration for Superposition Analysis on Strassen Checkpoints.*
@@ -4661,15 +4661,15 @@ the correct HIDDEN_DIM for this specific checkpoint to avoid dimension mismatche
 - `_generate_comparison_plots` (line 694) `def _generate_comparison_plots(self, results)` - *Generate comparison plots across checkpoints.*
 
 #### `test_main.py`
-**Path:** [`tests/test_main.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/tests/test_main.py)
+**Path:** [`tests/test_main.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/tests/test_main.py)
 **File Doc:** *Función auxiliar (sin prefijo test_)*
 
 **Functions:**
 - `obtener_texto` (line 2) `def obtener_texto()`
 - `test_test` (line 6) `def test_test()`
 
-#### [`train_batch_sweep.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/train_batch_sweep.py)
-**Path:** [`train_batch_sweep.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/train_batch_sweep.py)
+#### [`train_batch_sweep.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/train_batch_sweep.py)
+**Path:** [`train_batch_sweep.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/train_batch_sweep.py)
 **File Doc:** *train_batch_sweep.py*
 
 **Classes:**
@@ -4678,8 +4678,8 @@ the correct HIDDEN_DIM for this specific checkpoint to avoid dimension mismatche
 **Functions:**
 - `train_for_batch_size` (line 11) `def train_for_batch_size(B, seed, output_dir)`
 
-#### [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/unified_hidden_connections_suite.py)
-**Path:** [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/unified_hidden_connections_suite.py)
+#### [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/unified_hidden_connections_suite.py)
+**Path:** [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/unified_hidden_connections_suite.py)
 **File Doc:** *Unified Hidden Connections Suite ================================ A single-file experimental framework designed to test five theoretically motivated hidden connections in the Strassen-Strassen neural network architecture. The suite implements exact reproduction of the original bilinear model and subjects it to rigorous falsification protocols.  Experiments: 1. Ricci-MBL Duality: Links geometric curvature smoothing to spectral integrability transitions. 2. Altland-Zirnbauer Symmetry Dial: Maps the imaginary-weight control parameter to random matrix universality classes. 3. Conformal Isomorphism: Stress-tests Moebius invariance to probe whether the network learns the underlying conformal operator. 4. Compression Frontier: Tests the thermodynamic uncertainty relation between effective Planck constant and superposition metric. 5. Holographic Pruning: Distinguishes area-law (crystal) from volume-law (glass) information encoding via structured ablation.  Architecture: SOLID principles, configuration-driven, no hardcoded magic numbers, production-grade error handling, fully autonomous execution.*
 
 **Classes:**
@@ -4795,8 +4795,8 @@ weight decay values.*
 - `_aggregate_verdicts` (line 1150) `def _aggregate_verdicts(self, all_results)`
 - `_serialize_config` (line 1163) `def _serialize_config(self)`
 
-#### [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py)
-**Path:** [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py)
+#### [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/xray_tensor_diffractometer.py)
+**Path:** [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/xray_tensor_diffractometer.py)
 
 **Classes:**
 - `Config` (line 27) `class Config`
@@ -4969,7 +4969,7 @@ FIX: Ahora calcula exponentes críticos y ecuación de estado para cada checkpoi
 
 ### SH (1 files)
 
-#### [`install.sh`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/install.sh)
-**Path:** [`install.sh`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/install.sh)
+#### [`install.sh`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/install.sh)
+**Path:** [`install.sh`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/install.sh)
 
 *No symbols extracted*

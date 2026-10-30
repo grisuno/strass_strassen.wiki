@@ -2,11 +2,11 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 60 files at commit `f08f59266567`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
+Generated from 60 files at commit `d112f5ae4932`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
-- What it is: This article presents what I learned by attempting to induce the Strassen matrix multiplication structure in neural networks, and why I now view this work as materials engineering rather than theory, and how it may serve as a bridge between statistical thermodynamics and deep learning. ([`README.md:12`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/README.md#L12))
+- What it is: This article presents what I learned by attempting to induce the Strassen matrix multiplication structure in neural networks, and why I now view this work as materials engineering rather than theory, and how it may serve as a bridge between statistical thermodynamics and deep learning. ([`README.md:12`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/README.md#L12))
 - Domain vocabulary (term, files): `strassen` (48), `forward` (37), `get` (34), `compute` (33), `generate` (32), `model` (30), `load` (30), `checkpoint` (29), `batch` (28), `matrix` (28), `analysis` (27), `coefficients` (27), `training` (26), `multiplication` (24), `all` (23)
 - Business rules that the code cannot show live in section 7: record them there.
 
@@ -18,7 +18,7 @@ Detected commands:
 
 Session protocol:
 1. Start: read this file, then `readmenator . fresh` (exit 1 means run `readmenator . --rebuild`).
-2. Orient: [`readmenator-wiki/index.md`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-wiki/index.md); for a question use `readmenator . ask "<question>"` (local = entities + sources, `--global` = community reports).
+2. Orient: [`readmenator-wiki/index.md`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-wiki/index.md); for a question use `readmenator . ask "<question>"` (local = entities + sources, `--global` = community reports).
 3. Before editing a file: `grep -n '<file>' readmenator-agent/GOTCHAS.md readmenator-agent/SECURITY.md`.
 4. After the change: run the tests above, then `readmenator . --rebuild` so the maps, wiki, and this file stay true.
 5. End: record decisions, business rules, and gotchas with `readmenator . remember "<note>" --kind decision`.
@@ -29,8 +29,8 @@ Declared:
 - none declared in instruction files (add them to AGENTS.md or record them in section 7)
 
 Measured baseline:
-- Security findings at medium or above: 0 (see [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-agent/SECURITY.md)); do not add new ones.
-- Dependency cycles: 0; layer violations: 0 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-agent/GOTCHAS.md)).
+- Security findings at medium or above: 0 (see [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-agent/SECURITY.md)); do not add new ones.
+- Dependency cycles: 0; layer violations: 0 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-agent/GOTCHAS.md)).
 
 ## 4. Style norms
 
@@ -58,9 +58,9 @@ Measured baseline:
 
 ## 6. Risks to respect
 
-- God nodes (changes ripple widely): [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py), [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py), [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py), [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/all_test_extended.py), [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/unified_hidden_connections_suite.py)
-- Hotspots (complex and central): [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py), [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/all_test_extended.py), [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/percolation_analysis.py), [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py), [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py)
-- Full blast radius: [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-agent/GOTCHAS.md); findings: [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/readmenator-agent/SECURITY.md).
+- God nodes (changes ripple widely): [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/xray_tensor_diffractometer.py), [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py), [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py), [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/all_test_extended.py), [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/unified_hidden_connections_suite.py)
+- Hotspots (complex and central): [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/xray_tensor_diffractometer.py), [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/experiments/extended_experiments/all_test_extended.py), [`percolation_analysis.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/percolation_analysis.py), [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/full_seed_prospector.py), [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/dirac_polos_zeros.py)
+- Full blast radius: [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-agent/GOTCHAS.md); findings: [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/strass_strassen/blob/d112f5ae4932f5768ef684b87f1db0f2814445f8/readmenator-agent/SECURITY.md).
 
 ## 7. Session log (preserved across rebuilds)
 
