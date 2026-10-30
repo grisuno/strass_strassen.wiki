@@ -39,7 +39,7 @@ Previous: [KB_root.md](Agent-KB_root)
   - `LocalComplexityCalculator` (class, line 1849) `class LocalComplexityCalculator(IMetricCalculator)`
   - `SuperpositionCalculator` (class, line 1915) `class SuperpositionCalculator(IMetricCalculator)`
   - `ThermodynamicMetricsCalculator` (class, line 1964) `class ThermodynamicMetricsCalculator(IMetricCalculator)`
-  - `main` (method, line 2022) `def main()`
+  - `main` (function, line 2022) `def main()`
   - `calculate` (method, line 166) `def calculate(self)`
   - `compute` (method, line 174) `def compute(self, model, loss_mse, epoch)`
   - `save` (method, line 183) `def save(self, state, path)`
@@ -144,9 +144,9 @@ Previous: [KB_root.md](Agent-KB_root)
   - `StrassenTrainer` (class, line 407) `class StrassenTrainer`
   - `GrainBoundaryAnalyzer` (class, line 547) `class GrainBoundaryAnalyzer`
   - `GrainBoundaryPipeline` (class, line 726) `class GrainBoundaryPipeline`
-  - `run_training` (method, line 833) `def run_training(seed, config)`
-  - `run_analysis` (method, line 838) `def run_analysis(checkpoint_dir, output_dir, n_latest, config)`
-  - `main` (method, line 845) `def main()`
+  - `run_training` (function, line 833) `def run_training(seed, config)`
+  - `run_analysis` (function, line 838) `def run_analysis(checkpoint_dir, output_dir, n_latest, config)`
+  - `main` (function, line 845) `def main()`
   - `to_dict` (method, line 57) `def to_dict(self)`
   - `forward` (method, line 66) `def forward(self, a, b)`
   - `get_coefficients` (method, line 67) `def get_coefficients(self)`
@@ -235,7 +235,7 @@ Previous: [KB_root.md](Agent-KB_root)
   - `PhaseTransitionDetector` (class, line 454) `class PhaseTransitionDetector`
   - `ThermodynamicAnalyzer` (class, line 505) `class ThermodynamicAnalyzer`
   - `ThermodynamicPipeline` (class, line 837) `class ThermodynamicPipeline`
-  - `main` (method, line 1114) `def main()`
+  - `main` (function, line 1114) `def main()`
   - `forward` (method, line 60) `def forward(self, a, b)`
   - `get_coefficients` (method, line 61) `def get_coefficients(self)`
   - `calculate` (method, line 66) `def calculate(self, model)`
@@ -296,7 +296,7 @@ Previous: [KB_root.md](Agent-KB_root)
   - `_verify_universal_laws` (method, line 959) `def _verify_universal_laws(self, results)`
   - `_compute_kappa_correlation` (method, line 993) `def _compute_kappa_correlation(self, results)`
   - `_generate_text_report` (method, line 1023) `def _generate_text_report(self, summary, output_dir)`
-  - `extract_values` (method, line 908) `def extract_values(data_list, key_path)`
+  - `extract_values` (function, line 908) `def extract_values(data_list, key_path)`
 
 ## grigori_perelmans_ricci_flow.py
 - Doc: StrassenRicciFlow - Geometric Dynamics and Singularity Analysis  Analyzes neural network...
@@ -304,7 +304,7 @@ Previous: [KB_root.md](Agent-KB_root)
 - Language: py
 - Symbols:
   - `RicciConfig` (class, line 34) `class RicciConfig`
-  - `set_random_seed` (method, line 70) `def set_random_seed(seed)`
+  - `set_random_seed` (function, line 70) `def set_random_seed(seed)`
   - `BilinearStrassenModel` (class, line 82) `class BilinearStrassenModel(Module)`
   - `StrassenDataGenerator` (class, line 128) `class StrassenDataGenerator`
   - `CheckpointMigrator` (class, line 145) `class CheckpointMigrator(ABC)`
@@ -315,7 +315,7 @@ Previous: [KB_root.md](Agent-KB_root)
   - `SingularityEngine` (class, line 310) `class SingularityEngine`
   - `GeometricPlanckCalculator` (class, line 366) `class GeometricPlanckCalculator`
   - `RicciFlowAnalyzerPipeline` (class, line 430) `class RicciFlowAnalyzerPipeline`
-  - `main` (method, line 593) `def main()`
+  - `main` (function, line 593) `def main()`
   - `__init__` (method, line 86) `def __init__(self, config)`
   - `_initialize` (method, line 94) `def _initialize(self)`
   - `forward` (method, line 99) `def forward(self, a, b)`
@@ -356,7 +356,7 @@ Previous: [KB_root.md](Agent-KB_root)
 - Language: py
 - Symbols:
   - `CustomUnpickler` (class, line 36) `class CustomUnpickler(Unpickler)`
-  - `load_checkpoint_robust` (method, line 93) `def load_checkpoint_robust(path, device)`
+  - `load_checkpoint_robust` (function, line 93) `def load_checkpoint_robust(path, device)`
   - `HawkingConfiguration` (class, line 138) `class HawkingConfiguration`
   - `IModel` (class, line 188) `class IModel(Protocol)`
   - `BilinearStrassenModel` (class, line 197) `class BilinearStrassenModel(Module)`
@@ -370,7 +370,7 @@ Previous: [KB_root.md](Agent-KB_root)
   - `HorizonAreaCalculator` (class, line 939) `class HorizonAreaCalculator`
   - `HawkingRadiationCalculator` (class, line 991) `class HawkingRadiationCalculator`
   - `RobustHawkingAnalyzer` (class, line 1166) `class RobustHawkingAnalyzer`
-  - `main` (method, line 1406) `def main()`
+  - `main` (function, line 1406) `def main()`
   - `find_class` (method, line 44) `def find_class(self, module, name)`
   - `_create_dummy_class` (method, line 62) `def _create_dummy_class(self, name)`
   - `get_effective_input_dim` (method, line 172) `def get_effective_input_dim(self)`
@@ -418,7 +418,7 @@ Previous: [KB_root.md](Agent-KB_root)
   - `analyze_directory` (method, line 1295) `def analyze_directory(self, checkpoint_dir, output_dir, pattern)`
   - `_generate_summary` (method, line 1342) `def _generate_summary(self, results, errors)`
   - `DummyClass` (class, line 64) `class DummyClass`
-  - `extract_tensors` (method, line 317) `def extract_tensors(obj, prefix)`
+  - `extract_tensors` (function, line 317) `def extract_tensors(obj, prefix)`
   - `__init__` (method, line 65) `def __init__(self)`
   - `__repr__` (method, line 72) `def __repr__(self)`
   - `__getitem__` (method, line 75) `def __getitem__(self, key)`

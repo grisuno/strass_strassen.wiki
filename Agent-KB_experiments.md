@@ -7,17 +7,17 @@
 - Symbols:
   - `setup_matplotlib` (function, line 34) `def setup_matplotlib()`
   - `StrassenOperator` (class, line 51) `class StrassenOperator(Module)`
-  - `generate_batch` (method, line 87) `def generate_batch(n, device)`
-  - `generate_test_set` (method, line 93) `def generate_test_set(n, device)`
-  - `compute_delta` (method, line 100) `def compute_delta(model)`
-  - `verify_strassen_structure` (method, line 117) `def verify_strassen_structure(U_disc, V_disc, W_disc, tolerance)`
-  - `compute_S_theta` (method, line 138) `def compute_S_theta(model)`
-  - `compute_gradient_covariance` (method, line 154) `def compute_gradient_covariance(model, batch_size, n_samples)`
-  - `train_with_logging` (method, line 187) `def train_with_logging(batch_size, total_epochs, lr, wd, symmetric_init, seed, log_interval)`
-  - `sparsify_and_discretize` (method, line 274) `def sparsify_and_discretize(model, batch_size)`
-  - `run_phase_diagram` (method, line 327) `def run_phase_diagram()`
-  - `run_batch_size_effect` (method, line 429) `def run_batch_size_effect()`
-  - `main` (method, line 526) `def main()`
+  - `generate_batch` (function, line 87) `def generate_batch(n, device)`
+  - `generate_test_set` (function, line 93) `def generate_test_set(n, device)`
+  - `compute_delta` (function, line 100) `def compute_delta(model)`
+  - `verify_strassen_structure` (function, line 117) `def verify_strassen_structure(U_disc, V_disc, W_disc, tolerance)`
+  - `compute_S_theta` (function, line 138) `def compute_S_theta(model)`
+  - `compute_gradient_covariance` (function, line 154) `def compute_gradient_covariance(model, batch_size, n_samples)`
+  - `train_with_logging` (function, line 187) `def train_with_logging(batch_size, total_epochs, lr, wd, symmetric_init, seed, log_interval)`
+  - `sparsify_and_discretize` (function, line 274) `def sparsify_and_discretize(model, batch_size)`
+  - `run_phase_diagram` (function, line 327) `def run_phase_diagram()`
+  - `run_batch_size_effect` (function, line 429) `def run_batch_size_effect()`
+  - `main` (function, line 526) `def main()`
   - `__init__` (method, line 53) `def __init__(self, rank, symmetric_init)`
   - `forward` (method, line 67) `def forward(self, A, B)`
   - `slot_importance` (method, line 77) `def slot_importance(self)`
@@ -66,15 +66,15 @@
 - Language: py
 - Symbols:
   - `StrassenBilinear` (class, line 25) `class StrassenBilinear(Module)`
-  - `compute_delta` (method, line 51) `def compute_delta(model)`
-  - `verify_2x2` (method, line 68) `def verify_2x2(U, V, W, n_test)`
-  - `strassen_expand` (method, line 89) `def strassen_expand(A, B, U, V, W)`
-  - `verify_expansion` (method, line 126) `def verify_expansion(U, V, W, sizes)`
-  - `compute_S_theta` (method, line 152) `def compute_S_theta(model)`
-  - `load_checkpoint` (method, line 166) `def load_checkpoint(path)`
-  - `verify_checkpoint` (method, line 183) `def verify_checkpoint(checkpoint_path)`
-  - `run_noise_stability_test` (method, line 226) `def run_noise_stability_test(checkpoint_path, noise_levels)`
-  - `main` (method, line 249) `def main()`
+  - `compute_delta` (function, line 51) `def compute_delta(model)`
+  - `verify_2x2` (function, line 68) `def verify_2x2(U, V, W, n_test)`
+  - `strassen_expand` (function, line 89) `def strassen_expand(A, B, U, V, W)`
+  - `verify_expansion` (function, line 126) `def verify_expansion(U, V, W, sizes)`
+  - `compute_S_theta` (function, line 152) `def compute_S_theta(model)`
+  - `load_checkpoint` (function, line 166) `def load_checkpoint(path)`
+  - `verify_checkpoint` (function, line 183) `def verify_checkpoint(checkpoint_path)`
+  - `run_noise_stability_test` (function, line 226) `def run_noise_stability_test(checkpoint_path, noise_levels)`
+  - `main` (function, line 249) `def main()`
   - `__init__` (method, line 27) `def __init__(self, rank)`
   - `forward` (method, line 34) `def forward(self, A, B)`
   - `get_discrete_coefficients` (method, line 44) `def get_discrete_coefficients(self)`

@@ -1,13 +1,13 @@
 # Second Brain
 
-*Last synthesized: 2026-10-07 | 60 files | 1 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-30 | 60 files | 1 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/980836687311a0008897e8bc78bc6769271d80b3/xray_tensor_diffractometer.py), [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/980836687311a0008897e8bc78bc6769271d80b3/dirac_polos_zeros.py), [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/980836687311a0008897e8bc78bc6769271d80b3/full_seed_prospector.py). Architecturally it is 4 layers, dominant utility (56 files) across 1 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py), [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py), [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py). Architecturally it is 4 layers, dominant utility (55 files) across 1 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
 Communities are self-contained in the resolved import graph; no cross-boundary bridges were recorded.
 
@@ -18,13 +18,13 @@ Open work clusters around documentation (73% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 60 |
-| Symbols | 2071 |
+| Symbols | 2032 |
 | Resolved imports | 0 |
 | Languages | c, py, sh |
 | Communities | 1 |
 | Doc coverage | 73% (44/60 files) |
 | Security findings | 0 |
-| Estimated read cost | ~26648 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~26384 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -34,7 +34,7 @@ Open work clusters around documentation (73% file coverage), 0 security findings
 
 ```
 grep -rn '<keyword>' index.md community_*.md
-readmenator query "<question>" --target push_strass_strassen_20261007_212737
+readmenator query "<question>" --target strass_strassen
 ```
 
 ## Concept Wiki
@@ -45,11 +45,11 @@ readmenator query "<question>" --target push_strass_strassen_20261007_212737
 
 | File | Score |
 |------|-------|
-| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/980836687311a0008897e8bc78bc6769271d80b3/xray_tensor_diffractometer.py) | 13.2 |
-| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/980836687311a0008897e8bc78bc6769271d80b3/dirac_polos_zeros.py) | 12.3 |
-| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/980836687311a0008897e8bc78bc6769271d80b3/full_seed_prospector.py) | 11.6 |
-| [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/980836687311a0008897e8bc78bc6769271d80b3/experiments/extended_experiments/all_test_extended.py) | 11.4 |
-| [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/980836687311a0008897e8bc78bc6769271d80b3/unified_hidden_connections_suite.py) | 9.9 |
+| [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py) | 13.2 |
+| [`dirac_polos_zeros.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/dirac_polos_zeros.py) | 12.3 |
+| [`full_seed_prospector.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/full_seed_prospector.py) | 11.6 |
+| [`experiments/extended_experiments/all_test_extended.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/experiments/extended_experiments/all_test_extended.py) | 11.4 |
+| [`unified_hidden_connections_suite.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/unified_hidden_connections_suite.py) | 9.9 |
 
 ## Strongest Connections
 

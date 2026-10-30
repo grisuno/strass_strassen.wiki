@@ -23,7 +23,7 @@ Previous: [KB_root_p2.md](Agent-KB_root_p2)
   - `CheckpointManager` (class, line 605) `class CheckpointManager`
   - `MaxwellVisualizer` (class, line 625) `class MaxwellVisualizer`
   - `MaxwellAnalyzer` (class, line 677) `class MaxwellAnalyzer`
-  - `main` (method, line 788) `def main()`
+  - `main` (function, line 788) `def main()`
   - `get_effective_input_dim` (method, line 103) `def get_effective_input_dim(self)`
   - `get_total_parameters` (method, line 106) `def get_total_parameters(self)`
   - `get_coefficients` (method, line 117) `def get_coefficients(self)`
@@ -94,7 +94,7 @@ Previous: [KB_root_p2.md](Agent-KB_root_p2)
   - `MBLMetricsCollector` (class, line 855) `class MBLMetricsCollector`
   - `MBLCheckpointAnalyzer` (class, line 962) `class MBLCheckpointAnalyzer`
   - `MBLAnalysisPipeline` (class, line 1102) `class MBLAnalysisPipeline`
-  - `main` (method, line 1227) `def main()`
+  - `main` (function, line 1227) `def main()`
   - `get_effective_input_dim` (method, line 84) `def get_effective_input_dim(self)`
   - `get_total_parameters` (method, line 87) `def get_total_parameters(self)`
   - `get_coefficients` (method, line 95) `def get_coefficients(self)`
@@ -191,7 +191,7 @@ Previous: [KB_root_p2.md](Agent-KB_root_p2)
   - `IModel` (class, line 97) `class IModel(Protocol)`
   - `NumpyModelWrapper` (class, line 101) `class NumpyModelWrapper`
   - `_DummyObject` (class, line 148) `class _DummyObject`
-  - `_safe_torch_load` (method, line 165) `def _safe_torch_load(path)`
+  - `_safe_torch_load` (function, line 165) `def _safe_torch_load(path)`
   - `CheckpointMigrator` (class, line 264) `class CheckpointMigrator`
   - `WeightGraphConstructor` (class, line 350) `class WeightGraphConstructor`
   - `BondPercolationAnalyzer` (class, line 402) `class BondPercolationAnalyzer`
@@ -203,7 +203,7 @@ Previous: [KB_root_p2.md](Agent-KB_root_p2)
   - `PercolationVisualizationEngine` (class, line 837) `class PercolationVisualizationEngine`
   - `PercolationReportGenerator` (class, line 1049) `class PercolationReportGenerator`
   - `PercolationAnalysisPipeline` (class, line 1139) `class PercolationAnalysisPipeline`
-  - `main` (method, line 1264) `def main()`
+  - `main` (function, line 1264) `def main()`
   - `get_effective_input_dim` (method, line 82) `def get_effective_input_dim(self)`
   - `get_total_parameters` (method, line 85) `def get_total_parameters(self)`
   - `get_percolation_thresholds` (method, line 89) `def get_percolation_thresholds(self)`
@@ -214,8 +214,8 @@ Previous: [KB_root_p2.md](Agent-KB_root_p2)
   - `BilinearStrassenModel` (class, line 117) `class BilinearStrassenModel(Module)`
   - `__init__` (method, line 155) `def __init__(self)`
   - `__repr__` (method, line 161) `def __repr__(self)`
-  - `_patch_missing` (method, line 189) `def _patch_missing(exc)`
-  - `_cleanup` (method, line 230) `def _cleanup()`
+  - `_patch_missing` (function, line 189) `def _patch_missing(exc)`
+  - `_cleanup` (function, line 230) `def _cleanup()`
   - `migrate` (method, line 265) `def migrate(self, raw_data, config)`
   - `_migrate_dict` (method, line 285) `def _migrate_dict(self, state_dict, config)`
   - `_try_migrate_nested` (method, line 300) `def _try_migrate_nested(self, candidate, config)`
@@ -285,7 +285,7 @@ Previous: [KB_root_p2.md](Agent-KB_root_p2)
 - Language: py
 - Symbols:
   - `Configuration` (class, line 32) `class Configuration`
-  - `set_random_seed` (method, line 114) `def set_random_seed(seed)`
+  - `set_random_seed` (function, line 114) `def set_random_seed(seed)`
   - `BilinearStrassenModel` (class, line 127) `class BilinearStrassenModel(Module)`
   - `CheckpointMigrator` (class, line 194) `class CheckpointMigrator(ABC)`
   - `CustomFormatMigrator` (class, line 208) `class CustomFormatMigrator(CheckpointMigrator)`
@@ -301,9 +301,9 @@ Previous: [KB_root_p2.md](Agent-KB_root_p2)
   - `StrassenCheckpointLoader` (class, line 936) `class StrassenCheckpointLoader`
   - `StrassenPlanckAnalyzer` (class, line 1014) `class StrassenPlanckAnalyzer`
   - `ReportGenerator` (class, line 1165) `class ReportGenerator`
-  - `parse_arguments` (method, line 1339) `def parse_arguments()`
-  - `create_config_from_args` (method, line 1387) `def create_config_from_args(args)`
-  - `main` (method, line 1399) `def main()`
+  - `parse_arguments` (function, line 1339) `def parse_arguments()`
+  - `create_config_from_args` (function, line 1387) `def create_config_from_args(args)`
+  - `main` (function, line 1399) `def main()`
   - `__post_init__` (method, line 100) `def __post_init__(self)`
   - `__init__` (method, line 133) `def __init__(self, config)`
   - `_initialize_symmetric` (method, line 143) `def _initialize_symmetric(self)`
@@ -377,7 +377,7 @@ Previous: [KB_root_p2.md](Agent-KB_root_p2)
   - `CheckpointMigrator` (class, line 311) `class CheckpointMigrator`
   - `PurityAnalyzer` (class, line 361) `class PurityAnalyzer`
   - `PurityPipeline` (class, line 492) `class PurityPipeline`
-  - `main` (method, line 611) `def main()`
+  - `main` (function, line 611) `def main()`
   - `get_coefficients` (method, line 45) `def get_coefficients(self)`
   - `calculate` (method, line 50) `def calculate(self, model)`
   - `calculate` (method, line 55) `def calculate(self, loss_history)`
@@ -418,52 +418,80 @@ Previous: [KB_root_p2.md](Agent-KB_root_p2)
   - `generate_summary` (method, line 537) `def generate_summary(self, all_results, output_dir)`
   - `_generate_text_report` (method, line 574) `def _generate_text_report(self, summary, output_dir)`
 
-## repor_experiments.py
-- Doc: — Suite de experimentos corregido
+## scrodingger.py
 - Layer: utility
 - Language: py
 - Symbols:
-  - `ModelConfig` (class, line 78) `class ModelConfig`
-  - `TrainConfig` (class, line 86) `class TrainConfig`
-  - `Exp1Config` (class, line 96) `class Exp1Config`
-  - `Exp2Config` (class, line 103) `class Exp2Config`
-  - `Exp3Config` (class, line 108) `class Exp3Config`
-  - `Exp4Config` (class, line 114) `class Exp4Config`
-  - `Exp5Config` (class, line 120) `class Exp5Config`
-  - `SuiteConfig` (class, line 126) `class SuiteConfig`
-  - `BilinearModel` (class, line 141) `class BilinearModel(Module)`
-  - `discretize_q` (method, line 173) `def discretize_q(w)`
-  - `compute_delta` (method, line 176) `def compute_delta(U, V, W)`
-  - `phase2` (method, line 181) `def phase2(model)`
-  - `_verify_2x2` (method, line 204) `def _verify_2x2(U, V, W, n)`
-  - `zero_shot_verify` (method, line 214) `def zero_shot_verify(U, V, W, sizes)`
-  - `_recursive_strassen` (method, line 222) `def _recursive_strassen(U, V, W, n, trials)`
-  - `_strassen_rec` (method, line 234) `def _strassen_rec(A, B, U, V, W, n)`
-  - `compute_kappa` (method, line 262) `def compute_kappa(model, num_batches, bs)`
-  - `compute_alpha` (method, line 279) `def compute_alpha(delta)`
-  - `compute_teff` (method, line 284) `def compute_teff(model, num_batches, bs)`
-  - `classify_phase` (method, line 298) `def classify_phase(delta)`
-  - `load_checkpoint` (method, line 309) `def load_checkpoint(path, device)`
-  - `_extract_state` (method, line 329) `def _extract_state(d)`
-  - `train_model` (method, line 351) `def train_model(cfg, model, epochs, bs, wd, lr, callback)`
-  - `analyze_checkpoint` (method, line 378) `def analyze_checkpoint(path, device)`
-  - `experiment1` (method, line 428) `def experiment1(cfg)`
-  - `experiment2` (method, line 475) `def experiment2(cfg)`
-  - `experiment3` (method, line 507) `def experiment3(cfg)`
-  - `experiment4` (method, line 563) `def experiment4(cfg)`
-  - `experiment5` (method, line 607) `def experiment5(cfg)`
-  - `_test_accuracy` (method, line 633) `def _test_accuracy(model, n, device)`
-  - `_random_prune` (method, line 644) `def _random_prune(model, fraction)`
-  - `_boundary_prune` (method, line 655) `def _boundary_prune(model, fraction)`
-  - `analyze_checkpoints` (method, line 665) `def analyze_checkpoints(ckpt_dir, device)`
-  - `main` (method, line 705) `def main()`
-  - `_save` (method, line 783) `def _save(data, path)`
-  - `__init__` (method, line 142) `def __init__(self, cfg)`
-  - `forward` (method, line 149) `def forward(self, A, B)`
-  - `slot_importance` (method, line 156) `def slot_importance(self)`
-  - `get_weights` (method, line 163) `def get_weights(self)`
-  - `get_flat` (method, line 167) `def get_flat(self)`
-  - `cb` (method, line 434) `def cb(ep, m, loss, acc)`
+  - `SchrodingerConfig` (class, line 19) `class SchrodingerConfig`
+  - `IModel` (class, line 44) `class IModel(Protocol)`
+  - `IWaveFunctionExtractor` (class, line 49) `class IWaveFunctionExtractor(Protocol)`
+  - `IPotentialCalculator` (class, line 54) `class IPotentialCalculator(Protocol)`
+  - `IHamiltonianConstructor` (class, line 59) `class IHamiltonianConstructor(Protocol)`
+  - `IEigenvalueSolver` (class, line 64) `class IEigenvalueSolver(Protocol)`
+  - `ITimeEvolver` (class, line 69) `class ITimeEvolver(Protocol)`
+  - `IExpectationValueCalculator` (class, line 74) `class IExpectationValueCalculator(Protocol)`
+  - `IUncertaintyCalculator` (class, line 79) `class IUncertaintyCalculator(Protocol)`
+  - `ICheckpointLoader` (class, line 84) `class ICheckpointLoader(Protocol)`
+  - `ICheckpointMigrator` (class, line 89) `class ICheckpointMigrator(Protocol)`
+  - `BilinearModel` (class, line 93) `class BilinearModel(Module)`
+  - `WaveFunctionExtractor` (class, line 121) `class WaveFunctionExtractor`
+  - `PotentialCalculator` (class, line 128) `class PotentialCalculator`
+  - `HamiltonianConstructor` (class, line 150) `class HamiltonianConstructor`
+  - `EigenvalueSolver` (class, line 170) `class EigenvalueSolver`
+  - `TimeEvolver` (class, line 194) `class TimeEvolver`
+  - `ExpectationValueCalculator` (class, line 216) `class ExpectationValueCalculator`
+  - `UncertaintyCalculator` (class, line 226) `class UncertaintyCalculator`
+  - `CheckpointLoader` (class, line 263) `class CheckpointLoader`
+  - `CheckpointMigrator` (class, line 271) `class CheckpointMigrator`
+  - `SchrodingerAnalyzer` (class, line 320) `class SchrodingerAnalyzer`
+  - `WaveFunctionVisualizer` (class, line 542) `class WaveFunctionVisualizer`
+  - `SchrodingerPipeline` (class, line 609) `class SchrodingerPipeline`
+  - `main` (function, line 779) `def main()`
+  - `get_coefficients` (method, line 45) `def get_coefficients(self)`
+  - `extract` (method, line 50) `def extract(self, model)`
+  - `calculate` (method, line 55) `def calculate(self, weights)`
+  - `construct` (method, line 60) `def construct(self, potential, mass)`
+  - `solve` (method, line 65) `def solve(self, hamiltonian, count)`
+  - `evolve` (method, line 70) `def evolve(self, initial_state, hamiltonian, time_steps, dt)`
+  - `calculate` (method, line 75) `def calculate(self, wave_function, operator)`
+  - `calculate` (method, line 80) `def calculate(self, wave_function, position_grid)`
+  - `load` (method, line 85) `def load(self, path, device)`
+  - `migrate` (method, line 90) `def migrate(self, raw_data)`
+  - `__init__` (method, line 94) `def __init__(self, hidden_dim, matrix_size)`
+  - `_initialize` (method, line 105) `def _initialize(self)`
+  - `forward` (method, line 110) `def forward(self, a, b)`
+  - `get_coefficients` (method, line 113) `def get_coefficients(self)`
+  - `extract` (method, line 122) `def extract(self, model)`
+  - `__init__` (method, line 129) `def __init__(self, config)`
+  - `calculate` (method, line 132) `def calculate(self, weights)`
+  - `__init__` (method, line 151) `def __init__(self, config)`
+  - `construct` (method, line 154) `def construct(self, potential, mass)`
+  - `__init__` (method, line 171) `def __init__(self, config)`
+  - `solve` (method, line 174) `def solve(self, hamiltonian, count)`
+  - `__init__` (method, line 195) `def __init__(self, config)`
+  - `evolve` (method, line 198) `def evolve(self, initial_state, hamiltonian, time_steps, dt)`
+  - `calculate` (method, line 217) `def calculate(self, wave_function, operator)`
+  - `__init__` (method, line 227) `def __init__(self, config)`
+  - `calculate` (method, line 230) `def calculate(self, wave_function, position_grid)`
+  - `load` (method, line 264) `def load(self, path, device)`
+  - `migrate` (method, line 272) `def migrate(self, raw_data)`
+  - `_migrate_dict` (method, line 284) `def _migrate_dict(self, state_dict)`
+  - `_migrate_custom_format` (method, line 293) `def _migrate_custom_format(self, state_dict)`
+  - `_migrate_coefs_format` (method, line 309) `def _migrate_coefs_format(self, state_dict)`
+  - `_migrate_standard_format` (method, line 316) `def _migrate_standard_format(self, state_dict)`
+  - `__init__` (method, line 321) `def __init__(self, checkpoint_path, config)`
+  - `_load_checkpoint` (method, line 335) `def _load_checkpoint(self)`
+  - `analyze` (method, line 357) `def analyze(self)`
+  - `_calculate_tunneling_probability` (method, line 451) `def _calculate_tunneling_probability(self, potential, wave_function)`
+  - `_count_degeneracy` (method, line 465) `def _count_degeneracy(self, eigenvalues)`
+  - `_print_report` (method, line 478) `def _print_report(self, results)`
+  - `__init__` (method, line 543) `def __init__(self, config)`
+  - `visualize` (method, line 546) `def visualize(self, data, output_path)`
+  - `__init__` (method, line 610) `def __init__(self, config)`
+  - `process_checkpoint` (method, line 614) `def process_checkpoint(self, checkpoint_path, output_dir)`
+  - `process_directory` (method, line 628) `def process_directory(self, checkpoint_dir, n_latest, output_dir)`
+  - `generate_summary` (method, line 655) `def generate_summary(self, all_results, output_dir)`
+  - `_generate_text_report` (method, line 718) `def _generate_text_report(self, summary, output_dir)`
 
 
 Next: [KB_root_p4.md](Agent-KB_root_p4)

@@ -1,6 +1,6 @@
 # Recipe: Reduce File Complexity
 
-Target hotspot: [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/980836687311a0008897e8bc78bc6769271d80b3/xray_tensor_diffractometer.py)
+Target hotspot: [`xray_tensor_diffractometer.py`](https://github.com/grisuno/strass_strassen/blob/f08f59266567f34a64858f844da1472fd249ff3e/xray_tensor_diffractometer.py)
 (complexity 1.0, centrality 1.0)
 
 1. Read dependents: `grep -n 'xray_tensor_diffractometer.py' readmenator-agent/ARCHITECTURE*.md`

@@ -31,6 +31,7 @@
 - [KB_root_p4](Agent-KB_root_p4)
 - [KB_statistics](Agent-KB_statistics)
 - [KB_training](Agent-KB_training)
+- [MEMORY](Agent-MEMORY)
 - [SECURITY](Agent-SECURITY)
 - [SYMBOLS](Agent-SYMBOLS)
 - [SYMBOLS_p2](Agent-SYMBOLS_p2)

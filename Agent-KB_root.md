@@ -16,7 +16,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
 - Language: py
 - Symbols:
   - `Configuration` (class, line 31) `class Configuration`
-  - `set_random_seed` (method, line 71) `def set_random_seed(seed)`
+  - `set_random_seed` (function, line 71) `def set_random_seed(seed)`
   - `BilinearStrassenModel` (class, line 77) `class BilinearStrassenModel(Module)`
   - `CheckpointMigrator` (class, line 100) `class CheckpointMigrator(ABC)`
   - `CustomFormatMigrator` (class, line 110) `class CustomFormatMigrator(CheckpointMigrator)`
@@ -28,7 +28,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
   - `BatchSizeThermodynamics` (class, line 217) `class BatchSizeThermodynamics`
   - `StrassenCheckpointLoader` (class, line 262) `class StrassenCheckpointLoader`
   - `StrassenPlanckAnalyzer` (class, line 292) `class StrassenPlanckAnalyzer`
-  - `main` (method, line 341) `def main()`
+  - `main` (function, line 341) `def main()`
   - `__init__` (method, line 78) `def __init__(self, config)`
   - `forward` (method, line 88) `def forward(self, a, b)`
   - `get_coefficients` (method, line 91) `def get_coefficients(self)`
@@ -63,7 +63,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
 - Language: py
 - Symbols:
   - `Config` (class, line 19) `class Config`
-  - `set_seed` (method, line 30) `def set_seed(seed)`
+  - `set_seed` (function, line 30) `def set_seed(seed)`
   - `CheckpointLoadingError` (class, line 37) `class CheckpointLoadingError(Exception)`
   - `ICheckpointLoader` (class, line 40) `class ICheckpointLoader(ABC)`
   - `CheckpointLoader` (class, line 45) `class CheckpointLoader(ICheckpointLoader)`
@@ -71,12 +71,12 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
   - `BilinearStrassenModel` (class, line 118) `class BilinearStrassenModel(Module)`
   - `CrystallographyMetrics` (class, line 137) `class CrystallographyMetrics`
   - `DLProgram` (class, line 199) `class DLProgram`
-  - `main` (method, line 935) `def main()`
-  - `_simulate_training_trajectory` (method, line 951) `def _simulate_training_trajectory(self, final_params, final_delta)`
-  - `_compute_generalization_entropy` (method, line 962) `def _compute_generalization_entropy(self, params, successful_ckpts)`
-  - `_fit_timescale` (method, line 1016) `def _fit_timescale(self, entropy_values)`
-  - `_plot_entropy_production` (method, line 1026) `def _plot_entropy_production(self, t, S, dS_dt, ckpt_name)`
-  - `phase3_extensivity_law` (method, line 1044) `def phase3_extensivity_law(self)`
+  - `main` (function, line 935) `def main()`
+  - `_simulate_training_trajectory` (function, line 951) `def _simulate_training_trajectory(self, final_params, final_delta)`
+  - `_compute_generalization_entropy` (function, line 962) `def _compute_generalization_entropy(self, params, successful_ckpts)`
+  - `_fit_timescale` (function, line 1016) `def _fit_timescale(self, entropy_values)`
+  - `_plot_entropy_production` (function, line 1026) `def _plot_entropy_production(self, t, S, dS_dt, ckpt_name)`
+  - `phase3_extensivity_law` (function, line 1044) `def phase3_extensivity_law(self)`
   - `load_checkpoint` (method, line 42) `def load_checkpoint(self, path, device)`
   - `load_checkpoint` (method, line 46) `def load_checkpoint(self, path, device)`
   - `migrate_checkpoint` (method, line 54) `def migrate_checkpoint(raw_data)`
@@ -118,10 +118,10 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
   - `_find_broken_symmetries` (method, line 895) `def _find_broken_symmetries(self, coeffs)`
   - `_measure_uncertainty` (method, line 903) `def _measure_uncertainty(self, coeffs, basis)`
   - `_plot_uncertainty_distribution` (method, line 914) `def _plot_uncertainty_distribution(self, coeffs, symmetry_basis, ckpt_name)`
-  - `model` (method, line 1017) `def model(t, A, tau, C)`
-  - `convert_to_serializable` (method, line 310) `def convert_to_serializable(obj)`
-  - `model` (method, line 692) `def model(t, A, tau, C)`
-  - `model` (method, line 813) `def model(N, alpha, beta)`
+  - `model` (function, line 1017) `def model(t, A, tau, C)`
+  - `convert_to_serializable` (function, line 310) `def convert_to_serializable(obj)`
+  - `model` (function, line 692) `def model(t, A, tau, C)`
+  - `model` (function, line 813) `def model(N, alpha, beta)`
 
 ## compute_gns_checkpoints.py
 - Layer: utility
@@ -136,7 +136,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
 - Language: py
 - Symbols:
   - `Config` (class, line 25) `class Config`
-  - `set_seed` (method, line 35) `def set_seed(seed)`
+  - `set_seed` (function, line 35) `def set_seed(seed)`
   - `BilinearStrassenModel` (class, line 44) `class BilinearStrassenModel(Module)`
   - `CheckpointMigrator` (class, line 71) `class CheckpointMigrator`
   - `StrassenDataGenerator` (class, line 155) `class StrassenDataGenerator`
@@ -147,7 +147,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
   - `CrystalPurityIndex` (class, line 345) `class CrystalPurityIndex`
   - `StrassenCrystallographer` (class, line 416) `class StrassenCrystallographer`
   - `LocalComplexity` (class, line 523) `class LocalComplexity`
-  - `main` (method, line 542) `def main()`
+  - `main` (function, line 542) `def main()`
   - `__init__` (method, line 45) `def __init__(self, n_slots)`
   - `_initialize_symmetric` (method, line 52) `def _initialize_symmetric(self)`
   - `forward` (method, line 57) `def forward(self, a, b)`
@@ -179,7 +179,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
   - `run_full_analysis` (method, line 445) `def run_full_analysis(self)`
   - `_save_report` (method, line 506) `def _save_report(self, report)`
   - `compute` (method, line 525) `def compute(model)`
-  - `dataloader_gen` (method, line 465) `def dataloader_gen()`
+  - `dataloader_gen` (function, line 465) `def dataloader_gen()`
 
 ## dirac_polos_zeros.py
 - Layer: utility
@@ -223,7 +223,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
   - `CombinedVisualizer` (class, line 966) `class CombinedVisualizer`
   - `SystemAnalyzer` (class, line 1070) `class SystemAnalyzer`
   - `AnalysisPipeline` (class, line 1288) `class AnalysisPipeline`
-  - `main` (method, line 1545) `def main()`
+  - `main` (function, line 1545) `def main()`
   - `forward` (method, line 55) `def forward(self, a, b)`
   - `get_coefficients` (method, line 56) `def get_coefficients(self)`
   - `extract` (method, line 61) `def extract(self, model)`
@@ -332,7 +332,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
   - `Experiment4CompressionFrontier` (class, line 570) `class Experiment4CompressionFrontier(IExperiment)`
   - `Experiment5HolographicPruning` (class, line 624) `class Experiment5HolographicPruning(IExperiment)`
   - `UnifiedSuite` (class, line 699) `class UnifiedSuite`
-  - `main` (method, line 745) `def main()`
+  - `main` (function, line 745) `def main()`
   - `__post_init__` (method, line 63) `def __post_init__(self)`
   - `__init__` (method, line 101) `def __init__(self, config)`
   - `forward` (method, line 115) `def forward(self, A, B)`
@@ -371,7 +371,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
   - `run` (method, line 637) `def run(self, model)`
   - `__init__` (method, line 701) `def __init__(self, config)`
   - `execute_all` (method, line 712) `def execute_all(self)`
-  - `loss_fn` (method, line 254) `def loss_fn(flat_param_tensor)`
+  - `loss_fn` (function, line 254) `def loss_fn(flat_param_tensor)`
 
 ## fermi.py
 - Doc: plot_band_structures: Generate comparison plots of band structures across checkpoints.
@@ -396,7 +396,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2), [KB_root_
   - `CheckpointMigrator` (class, line 408) `class CheckpointMigrator`
   - `FermiLevelAnalyzer` (class, line 458) `class FermiLevelAnalyzer`
   - `FermiPipeline` (class, line 608) `class FermiPipeline`
-  - `main` (method, line 766) `def main()`
+  - `main` (function, line 766) `def main()`
   - `get_coefficients` (method, line 50) `def get_coefficients(self)`
   - `construct` (method, line 55) `def construct(self, weights, k)`
   - `calculate` (method, line 60) `def calculate(self, model)`

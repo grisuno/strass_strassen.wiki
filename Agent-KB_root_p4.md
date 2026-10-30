@@ -1,81 +1,6 @@
 # Subsystem: root (page 4 of 4)
 Previous: [KB_root_p3.md](Agent-KB_root_p3)
 
-## scrodingger.py
-- Layer: utility
-- Language: py
-- Symbols:
-  - `SchrodingerConfig` (class, line 19) `class SchrodingerConfig`
-  - `IModel` (class, line 44) `class IModel(Protocol)`
-  - `IWaveFunctionExtractor` (class, line 49) `class IWaveFunctionExtractor(Protocol)`
-  - `IPotentialCalculator` (class, line 54) `class IPotentialCalculator(Protocol)`
-  - `IHamiltonianConstructor` (class, line 59) `class IHamiltonianConstructor(Protocol)`
-  - `IEigenvalueSolver` (class, line 64) `class IEigenvalueSolver(Protocol)`
-  - `ITimeEvolver` (class, line 69) `class ITimeEvolver(Protocol)`
-  - `IExpectationValueCalculator` (class, line 74) `class IExpectationValueCalculator(Protocol)`
-  - `IUncertaintyCalculator` (class, line 79) `class IUncertaintyCalculator(Protocol)`
-  - `ICheckpointLoader` (class, line 84) `class ICheckpointLoader(Protocol)`
-  - `ICheckpointMigrator` (class, line 89) `class ICheckpointMigrator(Protocol)`
-  - `BilinearModel` (class, line 93) `class BilinearModel(Module)`
-  - `WaveFunctionExtractor` (class, line 121) `class WaveFunctionExtractor`
-  - `PotentialCalculator` (class, line 128) `class PotentialCalculator`
-  - `HamiltonianConstructor` (class, line 150) `class HamiltonianConstructor`
-  - `EigenvalueSolver` (class, line 170) `class EigenvalueSolver`
-  - `TimeEvolver` (class, line 194) `class TimeEvolver`
-  - `ExpectationValueCalculator` (class, line 216) `class ExpectationValueCalculator`
-  - `UncertaintyCalculator` (class, line 226) `class UncertaintyCalculator`
-  - `CheckpointLoader` (class, line 263) `class CheckpointLoader`
-  - `CheckpointMigrator` (class, line 271) `class CheckpointMigrator`
-  - `SchrodingerAnalyzer` (class, line 320) `class SchrodingerAnalyzer`
-  - `WaveFunctionVisualizer` (class, line 542) `class WaveFunctionVisualizer`
-  - `SchrodingerPipeline` (class, line 609) `class SchrodingerPipeline`
-  - `main` (method, line 779) `def main()`
-  - `get_coefficients` (method, line 45) `def get_coefficients(self)`
-  - `extract` (method, line 50) `def extract(self, model)`
-  - `calculate` (method, line 55) `def calculate(self, weights)`
-  - `construct` (method, line 60) `def construct(self, potential, mass)`
-  - `solve` (method, line 65) `def solve(self, hamiltonian, count)`
-  - `evolve` (method, line 70) `def evolve(self, initial_state, hamiltonian, time_steps, dt)`
-  - `calculate` (method, line 75) `def calculate(self, wave_function, operator)`
-  - `calculate` (method, line 80) `def calculate(self, wave_function, position_grid)`
-  - `load` (method, line 85) `def load(self, path, device)`
-  - `migrate` (method, line 90) `def migrate(self, raw_data)`
-  - `__init__` (method, line 94) `def __init__(self, hidden_dim, matrix_size)`
-  - `_initialize` (method, line 105) `def _initialize(self)`
-  - `forward` (method, line 110) `def forward(self, a, b)`
-  - `get_coefficients` (method, line 113) `def get_coefficients(self)`
-  - `extract` (method, line 122) `def extract(self, model)`
-  - `__init__` (method, line 129) `def __init__(self, config)`
-  - `calculate` (method, line 132) `def calculate(self, weights)`
-  - `__init__` (method, line 151) `def __init__(self, config)`
-  - `construct` (method, line 154) `def construct(self, potential, mass)`
-  - `__init__` (method, line 171) `def __init__(self, config)`
-  - `solve` (method, line 174) `def solve(self, hamiltonian, count)`
-  - `__init__` (method, line 195) `def __init__(self, config)`
-  - `evolve` (method, line 198) `def evolve(self, initial_state, hamiltonian, time_steps, dt)`
-  - `calculate` (method, line 217) `def calculate(self, wave_function, operator)`
-  - `__init__` (method, line 227) `def __init__(self, config)`
-  - `calculate` (method, line 230) `def calculate(self, wave_function, position_grid)`
-  - `load` (method, line 264) `def load(self, path, device)`
-  - `migrate` (method, line 272) `def migrate(self, raw_data)`
-  - `_migrate_dict` (method, line 284) `def _migrate_dict(self, state_dict)`
-  - `_migrate_custom_format` (method, line 293) `def _migrate_custom_format(self, state_dict)`
-  - `_migrate_coefs_format` (method, line 309) `def _migrate_coefs_format(self, state_dict)`
-  - `_migrate_standard_format` (method, line 316) `def _migrate_standard_format(self, state_dict)`
-  - `__init__` (method, line 321) `def __init__(self, checkpoint_path, config)`
-  - `_load_checkpoint` (method, line 335) `def _load_checkpoint(self)`
-  - `analyze` (method, line 357) `def analyze(self)`
-  - `_calculate_tunneling_probability` (method, line 451) `def _calculate_tunneling_probability(self, potential, wave_function)`
-  - `_count_degeneracy` (method, line 465) `def _count_degeneracy(self, eigenvalues)`
-  - `_print_report` (method, line 478) `def _print_report(self, results)`
-  - `__init__` (method, line 543) `def __init__(self, config)`
-  - `visualize` (method, line 546) `def visualize(self, data, output_path)`
-  - `__init__` (method, line 610) `def __init__(self, config)`
-  - `process_checkpoint` (method, line 614) `def process_checkpoint(self, checkpoint_path, output_dir)`
-  - `process_directory` (method, line 628) `def process_directory(self, checkpoint_dir, n_latest, output_dir)`
-  - `generate_summary` (method, line 655) `def generate_summary(self, all_results, output_dir)`
-  - `_generate_text_report` (method, line 718) `def _generate_text_report(self, summary, output_dir)`
-
 ## superposition.py
 - Doc: Config: Configuration for Superposition Analysis on Strassen Checkpoints.
 - Layer: utility
@@ -94,7 +19,7 @@ Previous: [KB_root_p3.md](Agent-KB_root_p3)
   - `SuperpositionMetrics` (class, line 334) `class SuperpositionMetrics(IMetricsCalculator)`
   - `SAETrainer` (class, line 407) `class SAETrainer`
   - `StrassenCheckpointAnalyzer` (class, line 475) `class StrassenCheckpointAnalyzer(IAnalyzer)`
-  - `main` (method, line 765) `def main()`
+  - `main` (function, line 765) `def main()`
   - `__post_init__` (method, line 54) `def __post_init__(self)`
   - `load_checkpoint` (method, line 60) `def load_checkpoint(self, path, device)`
   - `compute` (method, line 64) `def compute(self)`
@@ -136,7 +61,7 @@ Previous: [KB_root_p3.md](Agent-KB_root_p3)
   - `_save_progress_checkpoint` (method, line 680) `def _save_progress_checkpoint(self, results)`
   - `_save_final_results` (method, line 687) `def _save_final_results(self, results)`
   - `_generate_comparison_plots` (method, line 694) `def _generate_comparison_plots(self, results)`
-  - `get_tensor` (method, line 148) `def get_tensor(key)`
+  - `get_tensor` (function, line 148) `def get_tensor(key)`
 
 ## train_batch_sweep.py
 - Layer: utility
@@ -180,7 +105,7 @@ Previous: [KB_root_p3.md](Agent-KB_root_p3)
   - `AreaPruningStrategy` (class, line 988) `class AreaPruningStrategy(IPruningStrategy)`
   - `Experiment5HolographicPruning` (class, line 1004) `class Experiment5HolographicPruning(IExperiment)`
   - `UnifiedSuite` (class, line 1078) `class UnifiedSuite`
-  - `main` (method, line 1182) `def main()`
+  - `main` (function, line 1182) `def main()`
   - `__post_init__` (method, line 76) `def __post_init__(self)`
   - `__init__` (method, line 190) `def __init__(self, config)`
   - `forward` (method, line 203) `def forward(self, A, B)`
@@ -248,7 +173,7 @@ Previous: [KB_root_p3.md](Agent-KB_root_p3)
   - `run_all` (method, line 1127) `def run_all(self)`
   - `_aggregate_verdicts` (method, line 1150) `def _aggregate_verdicts(self, all_results)`
   - `_serialize_config` (method, line 1163) `def _serialize_config(self)`
-  - `checkpoint_callback` (method, line 691) `def checkpoint_callback(epoch, m, loss, acc)`
+  - `checkpoint_callback` (function, line 691) `def checkpoint_callback(epoch, m, loss, acc)`
 
 ## xray_tensor_diffractometer.py
 - Doc: EpitaxialGrowthEngine: Motor de crecimiento epitaxial para cristales algorítmicos.
@@ -256,9 +181,9 @@ Previous: [KB_root_p3.md](Agent-KB_root_p3)
 - Language: py
 - Symbols:
   - `Config` (class, line 27) `class Config`
-  - `set_seed` (method, line 64) `def set_seed(seed)`
-  - `setup_logger` (method, line 72) `def setup_logger(name, level)`
-  - `run_epitaxy_from_best_crystal` (method, line 86) `def run_epitaxy_from_best_crystal(checkpoint_dir, target_sizes)`
+  - `set_seed` (function, line 64) `def set_seed(seed)`
+  - `setup_logger` (function, line 72) `def setup_logger(name, level)`
+  - `run_epitaxy_from_best_crystal` (function, line 86) `def run_epitaxy_from_best_crystal(checkpoint_dir, target_sizes)`
   - `ICheckpointLoader` (class, line 146) `class ICheckpointLoader(Protocol)`
   - `IMetricsCalculator` (class, line 149) `class IMetricsCalculator(Protocol)`
   - `IDataGenerator` (class, line 152) `class IDataGenerator(Protocol)`
@@ -278,7 +203,7 @@ Previous: [KB_root_p3.md](Agent-KB_root_p3)
   - `CheckpointMigrator` (class, line 1405) `class CheckpointMigrator`
   - `BoltzmannAnalysisProgram` (class, line 1490) `class BoltzmannAnalysisProgram`
   - `StrassenCrystallographer` (class, line 2610) `class StrassenCrystallographer`
-  - `main` (method, line 2683) `def main()`
+  - `main` (function, line 2683) `def main()`
   - `load_checkpoint` (method, line 147) `def load_checkpoint(self, path, device)`
   - `compute` (method, line 150) `def compute(self, model)`
   - `generate_batch` (method, line 153) `def generate_batch(self, batch_size)`
@@ -378,13 +303,13 @@ Previous: [KB_root_p3.md](Agent-KB_root_p3)
   - `run_full_analysis` (method, line 2634) `def run_full_analysis(self)`
   - `_assign_grade` (method, line 2656) `def _assign_grade(self, delta, alpha)`
   - `_save_report` (method, line 2668) `def _save_report(self, report)`
-  - `generate_batch` (method, line 373) `def generate_batch(batch_size)`
-  - `get_tensor` (method, line 1444) `def get_tensor(key)`
-  - `model` (method, line 2415) `def model(t, A, tau, C)`
-  - `model` (method, line 2488) `def model(N, alpha, beta)`
-  - `convert_to_serializable` (method, line 2590) `def convert_to_serializable(obj)`
-  - `dataloader` (method, line 2637) `def dataloader()`
-  - `sample_dataloader` (method, line 1906) `def sample_dataloader()`
-  - `sample_dataloader` (method, line 2039) `def sample_dataloader()`
-  - `dataloader` (method, line 1522) `def dataloader()`
+  - `generate_batch` (function, line 373) `def generate_batch(batch_size)`
+  - `get_tensor` (function, line 1444) `def get_tensor(key)`
+  - `model` (function, line 2415) `def model(t, A, tau, C)`
+  - `model` (function, line 2488) `def model(N, alpha, beta)`
+  - `convert_to_serializable` (function, line 2590) `def convert_to_serializable(obj)`
+  - `dataloader` (function, line 2637) `def dataloader()`
+  - `sample_dataloader` (function, line 1906) `def sample_dataloader()`
+  - `sample_dataloader` (function, line 2039) `def sample_dataloader()`
+  - `dataloader` (function, line 1522) `def dataloader()`
 

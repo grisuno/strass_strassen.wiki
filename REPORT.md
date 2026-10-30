@@ -1,6 +1,6 @@
 # Audit Report
 
-*Project: push_strass_strassen_20261007_212737 | 2026-10-07 | offline, deterministic*
+*Project: strass_strassen | 2026-10-30 | offline, deterministic*
 
 ## Confidence Trail
 
@@ -9,7 +9,7 @@ Every edge is tagged. Extracted means parsed from source; inferred means derived
 | Confidence | Count | Meaning |
 |------------|-------|---------|
 | EXTRACTED | 0 | Resolved import edges parsed from source |
-| EXTRACTED | 638 | Raw import statements (may include externals) |
+| EXTRACTED | 617 | Raw import statements (may include externals) |
 | INFERRED | 0 | Surprising cross-community bridges |
 | AMBIGUOUS | 0 | No uncertain edges are emitted by the static scanner |
 
@@ -31,7 +31,7 @@ Every edge is tagged. Extracted means parsed from source; inferred means derived
 
 ## Token Benchmark
 
-- Wiki index plus community pages estimate: ~26648 tokens (chars/4).
+- Wiki index plus community pages estimate: ~26384 tokens (chars/4).
 - Full re-read of every source file would cost strictly more on any non-trivial project; this wiki is the cheaper entry point.
 - Generation cost: $0, offline, no network calls.
 

@@ -25,7 +25,7 @@
   - `DiscretizationAnalyzer` (class, line 809) `class DiscretizationAnalyzer`
   - `ExpansionVerifier` (class, line 851) `class ExpansionVerifier`
   - `ExperimentPipeline` (class, line 879) `class ExperimentPipeline`
-  - `main` (method, line 1403) `def main()`
+  - `main` (function, line 1403) `def main()`
   - `__init__` (method, line 89) `def __init__(self)`
   - `__init__` (method, line 96) `def __init__(self, config)`
   - `begin` (method, line 101) `def begin(self, experiment_name)`
@@ -118,7 +118,7 @@
   - `run_all_experiments` (method, line 1332) `def run_all_experiments(self)`
   - `_save_results` (method, line 1371) `def _save_results(self)`
   - `_generate_summary` (method, line 1379) `def _generate_summary(self)`
-  - `checker` (method, line 1253) `def checker()`
+  - `checker` (function, line 1253) `def checker()`
 
 ## experiments/extended_experiments/exp1_covariance_spectrometry.py
 - Doc: EXPERIMENT 1: Gradient Covariance Spectrometry (CRITICAL)
@@ -127,12 +127,12 @@
 - Symbols:
   - `setup_matplotlib` (function, line 22) `def setup_matplotlib()`
   - `StrassenOperator` (class, line 48) `class StrassenOperator(Module)`
-  - `generate_batch` (method, line 112) `def generate_batch(n, scale)`
-  - `compute_gradient_covariance` (method, line 120) `def compute_gradient_covariance(model, batch_size, n_samples)`
-  - `load_checkpoint` (method, line 196) `def load_checkpoint(checkpoint_path)`
-  - `analyze_checkpoint` (method, line 222) `def analyze_checkpoint(checkpoint_path, batch_sizes, n_samples, n_runs)`
-  - `main` (method, line 277) `def main()`
-  - `generate_visualization` (method, line 380) `def generate_visualization(results, output_dir)`
+  - `generate_batch` (function, line 112) `def generate_batch(n, scale)`
+  - `compute_gradient_covariance` (function, line 120) `def compute_gradient_covariance(model, batch_size, n_samples)`
+  - `load_checkpoint` (function, line 196) `def load_checkpoint(checkpoint_path)`
+  - `analyze_checkpoint` (function, line 222) `def analyze_checkpoint(checkpoint_path, batch_sizes, n_samples, n_runs)`
+  - `main` (function, line 277) `def main()`
+  - `generate_visualization` (function, line 380) `def generate_visualization(results, output_dir)`
   - `__init__` (method, line 54) `def __init__(self, rank)`
   - `forward` (method, line 61) `def forward(self, A, B)`
   - `get_all_parameters` (method, line 71) `def get_all_parameters(self)`
@@ -145,16 +145,16 @@
 - Symbols:
   - `setup_matplotlib` (function, line 25) `def setup_matplotlib()`
   - `StrassenOperator` (class, line 49) `class StrassenOperator(Module)`
-  - `generate_batch` (method, line 99) `def generate_batch(n, scale)`
-  - `compute_gradient_covariance_matrix` (method, line 107) `def compute_gradient_covariance_matrix(model, n_samples, batch_size)`
-  - `get_eigenbasis` (method, line 139) `def get_eigenbasis(covariance)`
-  - `load_checkpoint` (method, line 150) `def load_checkpoint(checkpoint_path)`
-  - `experiment_treatment_a_gradient_noise` (method, line 172) `def experiment_treatment_a_gradient_noise(model, noise_std, n_test)`
-  - `experiment_treatment_b_weight_noise` (method, line 212) `def experiment_treatment_b_weight_noise(model, noise_std, n_test)`
-  - `experiment_treatment_c_structured_noise` (method, line 246) `def experiment_treatment_c_structured_noise(model, covariance, noise_std, n_test)`
-  - `run_noise_ablation` (method, line 315) `def run_noise_ablation(checkpoint_path, noise_levels)`
-  - `main` (method, line 348) `def main()`
-  - `generate_visualization` (method, line 433) `def generate_visualization(results, output_dir)`
+  - `generate_batch` (function, line 99) `def generate_batch(n, scale)`
+  - `compute_gradient_covariance_matrix` (function, line 107) `def compute_gradient_covariance_matrix(model, n_samples, batch_size)`
+  - `get_eigenbasis` (function, line 139) `def get_eigenbasis(covariance)`
+  - `load_checkpoint` (function, line 150) `def load_checkpoint(checkpoint_path)`
+  - `experiment_treatment_a_gradient_noise` (function, line 172) `def experiment_treatment_a_gradient_noise(model, noise_std, n_test)`
+  - `experiment_treatment_b_weight_noise` (function, line 212) `def experiment_treatment_b_weight_noise(model, noise_std, n_test)`
+  - `experiment_treatment_c_structured_noise` (function, line 246) `def experiment_treatment_c_structured_noise(model, covariance, noise_std, n_test)`
+  - `run_noise_ablation` (function, line 315) `def run_noise_ablation(checkpoint_path, noise_levels)`
+  - `main` (function, line 348) `def main()`
+  - `generate_visualization` (function, line 433) `def generate_visualization(results, output_dir)`
   - `__init__` (method, line 54) `def __init__(self, rank)`
   - `forward` (method, line 61) `def forward(self, A, B)`
   - `get_all_parameters` (method, line 71) `def get_all_parameters(self)`
@@ -169,14 +169,14 @@
 - Symbols:
   - `setup_matplotlib` (function, line 32) `def setup_matplotlib()`
   - `StrassenOperator` (class, line 56) `class StrassenOperator(Module)`
-  - `generate_batch` (method, line 114) `def generate_batch(n, scale)`
-  - `compute_kappa` (method, line 121) `def compute_kappa(model, n_samples, batch_size)`
-  - `load_checkpoint` (method, line 166) `def load_checkpoint(checkpoint_path)`
-  - `simulate_early_prediction` (method, line 188) `def simulate_early_prediction(checkpoint_path, early_epoch_fraction)`
-  - `run_prospective_prediction_experiment` (method, line 236) `def run_prospective_prediction_experiment(checkpoint_files)`
-  - `compute_roc_analysis` (method, line 252) `def compute_roc_analysis(predictions)`
-  - `main` (method, line 313) `def main()`
-  - `generate_visualization` (method, line 410) `def generate_visualization(results, predictions, output_dir)`
+  - `generate_batch` (function, line 114) `def generate_batch(n, scale)`
+  - `compute_kappa` (function, line 121) `def compute_kappa(model, n_samples, batch_size)`
+  - `load_checkpoint` (function, line 166) `def load_checkpoint(checkpoint_path)`
+  - `simulate_early_prediction` (function, line 188) `def simulate_early_prediction(checkpoint_path, early_epoch_fraction)`
+  - `run_prospective_prediction_experiment` (function, line 236) `def run_prospective_prediction_experiment(checkpoint_files)`
+  - `compute_roc_analysis` (function, line 252) `def compute_roc_analysis(predictions)`
+  - `main` (function, line 313) `def main()`
+  - `generate_visualization` (function, line 410) `def generate_visualization(results, predictions, output_dir)`
   - `__init__` (method, line 59) `def __init__(self, rank)`
   - `forward` (method, line 66) `def forward(self, A, B)`
   - `get_all_parameters` (method, line 76) `def get_all_parameters(self)`
@@ -192,11 +192,11 @@
 - Symbols:
   - `setup_matplotlib` (function, line 27) `def setup_matplotlib()`
   - `StrassenOperator` (class, line 51) `class StrassenOperator(Module)`
-  - `generate_batch` (method, line 117) `def generate_batch(n, scale)`
-  - `load_checkpoint` (method, line 124) `def load_checkpoint(checkpoint_path)`
-  - `simulate_trajectory_perturbation` (method, line 146) `def simulate_trajectory_perturbation(checkpoint_path, perturbations)`
-  - `main` (method, line 277) `def main()`
-  - `generate_visualization` (method, line 398) `def generate_visualization(results, output_dir)`
+  - `generate_batch` (function, line 117) `def generate_batch(n, scale)`
+  - `load_checkpoint` (function, line 124) `def load_checkpoint(checkpoint_path)`
+  - `simulate_trajectory_perturbation` (function, line 146) `def simulate_trajectory_perturbation(checkpoint_path, perturbations)`
+  - `main` (function, line 277) `def main()`
+  - `generate_visualization` (function, line 398) `def generate_visualization(results, output_dir)`
   - `__init__` (method, line 54) `def __init__(self, rank)`
   - `forward` (method, line 61) `def forward(self, A, B)`
   - `get_all_parameters` (method, line 71) `def get_all_parameters(self)`
@@ -205,7 +205,7 @@
   - `get_weight_direction` (method, line 91) `def get_weight_direction(self)`
   - `compute_gradient_norm` (method, line 96) `def compute_gradient_norm(self, A, B)`
   - `cosine_similarity` (method, line 110) `def cosine_similarity(self, other_params)`
-  - `compute_metrics` (method, line 194) `def compute_metrics(model, name)`
+  - `compute_metrics` (function, line 194) `def compute_metrics(model, name)`
 
 ## experiments/extended_experiments/exp5_discreteness_attractors.py
 - Doc: EXPERIMENT 5: Discreteness Attractors Measurement
@@ -219,18 +219,18 @@
 - Symbols:
   - `setup_matplotlib` (function, line 24) `def setup_matplotlib()`
   - `StrassenOperator` (class, line 48) `class StrassenOperator(Module)`
-  - `generate_batch` (method, line 95) `def generate_batch(n, scale)`
-  - `load_checkpoint_robust` (method, line 101) `def load_checkpoint_robust(checkpoint_path, model)`
-  - `compute_gradient_covariance_safe` (method, line 135) `def compute_gradient_covariance_safe(model, batch_size, n_samples)`
-  - `run_all_experiments` (method, line 205) `def run_all_experiments()`
-  - `generate_summary_visualization` (method, line 496) `def generate_summary_visualization(results, output_dir)`
+  - `generate_batch` (function, line 95) `def generate_batch(n, scale)`
+  - `load_checkpoint_robust` (function, line 101) `def load_checkpoint_robust(checkpoint_path, model)`
+  - `compute_gradient_covariance_safe` (function, line 135) `def compute_gradient_covariance_safe(model, batch_size, n_samples)`
+  - `run_all_experiments` (function, line 205) `def run_all_experiments()`
+  - `generate_summary_visualization` (function, line 496) `def generate_summary_visualization(results, output_dir)`
   - `__init__` (method, line 51) `def __init__(self, rank)`
   - `forward` (method, line 58) `def forward(self, A, B)`
   - `get_all_parameters` (method, line 68) `def get_all_parameters(self)`
   - `set_parameters` (method, line 74) `def set_parameters(self, new_params)`
   - `count_active_slots` (method, line 81) `def count_active_slots(self, threshold)`
   - `compute_discretization_margin` (method, line 88) `def compute_discretization_margin(self)`
-  - `compute_accuracy` (method, line 324) `def compute_accuracy()`
+  - `compute_accuracy` (function, line 324) `def compute_accuracy()`
 
 ## experiments/extended_experiments/validate2.py
 - Doc: ExperimentConfig: Configuración centralizada para todos los experimentos.
@@ -248,9 +248,9 @@
   - `BootstrapStatistics` (class, line 1135) `class BootstrapStatistics`
   - `VisualizationGenerator` (class, line 1281) `class VisualizationGenerator`
   - `ExperimentOrchestrator` (class, line 1646) `class ExperimentOrchestrator`
-  - `find_grokked_checkpoint` (method, line 2313) `def find_grokked_checkpoint()`
-  - `analyze_checkpoints` (method, line 2353) `def analyze_checkpoints()`
-  - `main` (method, line 2423) `def main()`
+  - `find_grokked_checkpoint` (function, line 2313) `def find_grokked_checkpoint()`
+  - `analyze_checkpoints` (function, line 2353) `def analyze_checkpoints()`
+  - `main` (function, line 2423) `def main()`
   - `__post_init__` (method, line 115) `def __post_init__(self)`
   - `__init__` (method, line 139) `def __init__(self, rank)`
   - `_initialize_weights` (method, line 150) `def _initialize_weights(self)`
